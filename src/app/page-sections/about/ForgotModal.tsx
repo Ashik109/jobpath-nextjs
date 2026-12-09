@@ -9,7 +9,7 @@ export default function ForgotModal() {
 Forgot Password
               </h6>
               <button type={"button"} data-bs-dismiss={"modal"} aria-label={"Close"}>
-                <i className={"fa-regular fa-xmark text-primary"}>
+                <i className={"fa-solid fa-xmark text-primary"}>
 
                 </i>
               </button>
@@ -21,7 +21,7 @@ Your Email
                 </label>
                 <div className={"position-relative"}>
                   <input type={"email"} name={"email"} id={"fmail"} placeholder={"Enter your email"} required={true} />
-                  <i className={"fa-sharp fa-light fa-envelope icon"}>
+                  <i className={"fa-solid fa-envelope icon"}>
 
                   </i>
                 </div>

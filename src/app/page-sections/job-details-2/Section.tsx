@@ -186,7 +186,7 @@ Job Overview
                   </li>
                   <li className={"d-flex flex-wrap gap-3 gap-sm-0 align-items-center justify-content-between"}>
                     <span className={"left-text"}>
-                      <i className={"fa-sharp fa-thin fa-location-dot"}>
+                      <i className={"fa-solid fa-location-dot"}>
 
                       </i>
  Location
@@ -214,7 +214,7 @@ Job apply Process video
               <div className={"video__section__content style__two"}>
                 <img src={"/assets/img/pages/video-bg.webp"} alt={""} />
                 <a href={"https://www.youtube.com/watch?v=C9U1U15GSlM"} className={"video__play__btn"} title={"Play Video"} data-lightbox={""}>
-                  <i className={"fa-sharp fa-solid fa-play"}>
+                  <i className={"fa-solid fa-play"}>
 
                   </i>
                 </a>
@@ -254,7 +254,7 @@ Your Message
                   <textarea name={"message"} id={"message"} placeholder={"Message"}>
 
                   </textarea>
-                  <i className={"fa-thin fa-comment-lines"}>
+                  <i className={"fa-solid fa-comment-dots"}>
 
                   </i>
                 </div>
@@ -280,14 +280,14 @@ Senior UI Designer, Apple
                     </div>
                     <div className={"d-flex gap-3 justify-content-center justify-content-sm-start flex-wrap"}>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
                                         
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light rt-briefcase"}>
+                        <i className={"rt-briefcase"}>
 
                         </i>
  Full Time
@@ -308,14 +308,14 @@ Data Analysis, Amazon
                     </div>
                     <div className={"d-flex gap-3 justify-content-center justify-content-sm-start flex-wrap"}>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
                                         
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light rt-briefcase"}>
+                        <i className={"rt-briefcase"}>
 
                         </i>
  Full Time
@@ -336,14 +336,14 @@ Online Trainer, Udemy
                     </div>
                     <div className={"d-flex gap-3 justify-content-center justify-content-sm-start flex-wrap"}>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
                                         
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light rt-briefcase"}>
+                        <i className={"rt-briefcase"}>
 
                         </i>
  Full Time

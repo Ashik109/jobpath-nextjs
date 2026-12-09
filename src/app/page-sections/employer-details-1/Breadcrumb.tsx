@@ -24,7 +24,7 @@ export default function Breadcrumb({ detailContent }: { detailContent: DetailRec
                                     
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  {detailContent.location}

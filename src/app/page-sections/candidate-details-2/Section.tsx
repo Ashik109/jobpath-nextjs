@@ -32,7 +32,7 @@ Bachelor Degree
                   <li className={"d-flex flex-column gap-3 gap-sm-0 align-items-center justify-content-between"}>
                     <div className={"d-flex gap-3"}>
                       <span className={"icon"}>
-                        <i className={"fa-light rt-experience"}>
+                        <i className={"rt-experience"}>
 
                         </i>
                       </span>
@@ -66,7 +66,7 @@ $1000-$2000 M
                   <li className={"d-flex flex-column gap-3 gap-sm-0 align-items-center justify-content-between"}>
                     <div className={"d-flex gap-3"}>
                       <span className={"icon"}>
-                        <i className={"fa-sharp fa-thin fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
                       </span>
@@ -100,7 +100,7 @@ New Yourk, USA
                   <li className={"d-flex flex-column gap-3 gap-sm-0 align-items-center justify-content-between"}>
                     <div className={"d-flex gap-3"}>
                       <span className={"icon"}>
-                        <i className={"fa-light fa-user"}>
+                        <i className={"fa-solid fa-user"}>
 
                         </i>
                       </span>
@@ -276,7 +276,7 @@ Your Message
                   <textarea name={"rmessage"} id={"rmessage"} placeholder={"Message"}>
 
                   </textarea>
-                  <i className={"fa-thin fa-comment-lines"}>
+                  <i className={"fa-solid fa-comment-dots"}>
 
                   </i>
                 </div>
@@ -285,19 +285,19 @@ Your Message
 Your Rating 
                   </span>
                   <div className={"rating"}>
-                    <i className={"fa-sharp fa-solid fa-star"}>
+                    <i className={"fa-solid fa-star"}>
 
                     </i>
-                    <i className={"fa-sharp fa-solid fa-star"}>
+                    <i className={"fa-solid fa-star"}>
 
                     </i>
-                    <i className={"fa-sharp fa-solid fa-star"}>
+                    <i className={"fa-solid fa-star"}>
 
                     </i>
-                    <i className={"fa-sharp fa-solid fa-star"}>
+                    <i className={"fa-solid fa-star"}>
 
                     </i>
-                    <i className={"fa-solid fa-star-sharp-half-stroke"}>
+                    <i className={"fa-solid fa-star-half-stroke"}>
 
                     </i>
                   </div>
@@ -343,7 +343,7 @@ Your Message
                   <textarea name={"message"} id={"gmessage"} placeholder={"Message"}>
 
                   </textarea>
-                  <i className={"fa-thin fa-comment-lines"}>
+                  <i className={"fa-solid fa-comment-dots"}>
 
                   </i>
                 </div>
@@ -406,14 +406,14 @@ Software Engineer
                         </div>
                         <div className={"d-flex gap-3 flex-wrap gap-lg-4 fw-medium"}>
                           <div className={"d-flex gap-2 align-items-center"}>
-                            <i className={"fa-light fa-location-dot"}>
+                            <i className={"fa-solid fa-location-dot"}>
 
                             </i>
  Newyork, USA
                                                 
                           </div>
                           <div className={"d-flex gap-2 align-items-center"}>
-                            <i className={"fa-light rt-briefcase"}>
+                            <i className={"rt-briefcase"}>
 
                             </i>
  Full Time
@@ -441,14 +441,14 @@ UX Design
                         </div>
                         <div className={"d-flex gap-3 flex-wrap gap-lg-4 fw-medium"}>
                           <div className={"d-flex gap-2 align-items-center"}>
-                            <i className={"fa-light fa-location-dot"}>
+                            <i className={"fa-solid fa-location-dot"}>
 
                             </i>
  Newyork, USA
                                                 
                           </div>
                           <div className={"d-flex gap-2 align-items-center"}>
-                            <i className={"fa-light rt-briefcase"}>
+                            <i className={"rt-briefcase"}>
 
                             </i>
  Full Time
@@ -476,14 +476,14 @@ Ui Designer
                         </div>
                         <div className={"d-flex gap-3 flex-wrap gap-lg-4 fw-medium"}>
                           <div className={"d-flex gap-2 align-items-center"}>
-                            <i className={"fa-light fa-location-dot"}>
+                            <i className={"fa-solid fa-location-dot"}>
 
                             </i>
  Newyork, USA
                                                 
                           </div>
                           <div className={"d-flex gap-2 align-items-center"}>
-                            <i className={"fa-light rt-briefcase"}>
+                            <i className={"rt-briefcase"}>
 
                             </i>
  Full Time

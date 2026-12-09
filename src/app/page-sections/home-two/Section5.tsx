@@ -34,14 +34,14 @@ Ui/UX Designer
                   </div>
                   <div className={"d-flex gap-3 flex-wrap justify-content-center"}>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light fa-location-dot"}>
+                      <i className={"fa-solid fa-location-dot"}>
 
                       </i>
  Newyork, USA
                                     
                     </div>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light fa-briefcase"}>
+                      <i className={"fa-solid fa-briefcase"}>
 
                       </i>
  Full Time
@@ -78,14 +78,14 @@ Software Engineer
                   </div>
                   <div className={"d-flex gap-3 flex-wrap justify-content-center"}>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light fa-location-dot"}>
+                      <i className={"fa-solid fa-location-dot"}>
 
                       </i>
  Newyork, USA
                                     
                     </div>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light fa-briefcase"}>
+                      <i className={"fa-solid fa-briefcase"}>
 
                       </i>
  Full Time
@@ -122,14 +122,14 @@ UX Designer
                   </div>
                   <div className={"d-flex gap-3 flex-wrap justify-content-center"}>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light fa-location-dot"}>
+                      <i className={"fa-solid fa-location-dot"}>
 
                       </i>
  Newyork, USA
                                     
                     </div>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light fa-briefcase"}>
+                      <i className={"fa-solid fa-briefcase"}>
 
                       </i>
  Full Time
@@ -166,14 +166,14 @@ Blockchain Dev
                   </div>
                   <div className={"d-flex gap-3 flex-wrap justify-content-center"}>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light fa-location-dot"}>
+                      <i className={"fa-solid fa-location-dot"}>
 
                       </i>
  Newyork, USA
                                     
                     </div>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light fa-briefcase"}>
+                      <i className={"fa-solid fa-briefcase"}>
 
                       </i>
  Full Time

@@ -14,7 +14,7 @@ Search By Job Title
                   </label>
                   <div className={"position-relative"}>
                     <input type={"text"} id={"search"} placeholder={"Enter Type Of job"} required={true} />
-                    <i className={"fa-light fa-magnifying-glass"}>
+                    <i className={"fa-solid fa-magnifying-glass"}>
 
                     </i>
                   </div>
@@ -41,7 +41,7 @@ Chittagong
 Rajshahi
                       </option>
                     </select>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
                   </div>
@@ -89,7 +89,7 @@ Date Posted
 07 Mar 24
                       </option>
                     </select>
-                    <i className={"fa-light fa-clock"}>
+                    <i className={"fa-solid fa-clock"}>
 
                     </i>
                   </div>
@@ -260,7 +260,7 @@ Job Alert
                   </label>
                   <div className={"position-relative"}>
                     <input type={"text"} id={"alert"} placeholder={"Enter Type Of job"} required={true} />
-                    <i className={"fa-light fa-magnifying-glass"}>
+                    <i className={"fa-solid fa-magnifying-glass"}>
 
                     </i>
                   </div>

@@ -30,21 +30,21 @@ Senior UI Designer, Apple
                   </div>
                   <div className={"d-flex gap-3 flex-wrap gap-lg-4 fw-medium"}>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light fa-location-dot"}>
+                      <i className={"fa-solid fa-location-dot"}>
 
                       </i>
  Newyork, USA
                                     
                     </div>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light rt-briefcase"}>
+                      <i className={"rt-briefcase"}>
 
                       </i>
  Full Time
                                     
                     </div>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light fa-clock"}>
+                      <i className={"fa-solid fa-clock"}>
 
                       </i>
  3 Days Ago
@@ -67,7 +67,7 @@ web ui
                 </div>
                 <div className={"d-flex gap-3 flex-wrap"}>
                   <div className={"job__sallery d-flex gap-2 align-items-center"}>
-                    <i className={"fa-sharp rt-price-tag"}>
+                    <i className={"rt-price-tag"}>
 
                     </i>
  $500 
@@ -96,21 +96,21 @@ Software Engineer, Google
                   </div>
                   <div className={"d-flex gap-3 flex-wrap gap-lg-4 fw-medium"}>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light fa-location-dot"}>
+                      <i className={"fa-solid fa-location-dot"}>
 
                       </i>
  Newyork, USA
                                     
                     </div>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light rt-briefcase"}>
+                      <i className={"rt-briefcase"}>
 
                       </i>
  Full Time
                                     
                     </div>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light fa-clock"}>
+                      <i className={"fa-solid fa-clock"}>
 
                       </i>
  3 Days Ago
@@ -133,7 +133,7 @@ web ui
                 </div>
                 <div className={"d-flex gap-3 flex-wrap"}>
                   <div className={"job__sallery d-flex gap-2 align-items-center"}>
-                    <i className={"fa-sharp rt-price-tag"}>
+                    <i className={"rt-price-tag"}>
 
                     </i>
  $500 
@@ -162,21 +162,21 @@ Web Developer, Upwork
                   </div>
                   <div className={"d-flex gap-3 flex-wrap gap-lg-4 fw-medium"}>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light fa-location-dot"}>
+                      <i className={"fa-solid fa-location-dot"}>
 
                       </i>
  Newyork, USA
                                     
                     </div>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light rt-briefcase"}>
+                      <i className={"rt-briefcase"}>
 
                       </i>
  Full Time
                                     
                     </div>
                     <div className={"d-flex gap-2 align-items-center"}>
-                      <i className={"fa-light fa-clock"}>
+                      <i className={"fa-solid fa-clock"}>
 
                       </i>
  3 Days Ago
@@ -199,7 +199,7 @@ php
                 </div>
                 <div className={"d-flex gap-3 flex-wrap"}>
                   <div className={"job__sallery d-flex gap-2 align-items-center"}>
-                    <i className={"fa-sharp rt-price-tag"}>
+                    <i className={"rt-price-tag"}>
 
                     </i>
  $600 

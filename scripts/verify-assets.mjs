@@ -21,7 +21,7 @@ for (const file of files("src").filter(file => /\.(tsx|json)$/.test(file))) {
   const content = fs.readFileSync(file, "utf8");
   for (const match of content.matchAll(/["'](\/assets\/[^"'\s]+)["']/g)) if (!fs.existsSync(path.join("public", match[1]))) missing.add(match[1]);
 }
-for (const file of ["public/assets/css/style.css", "public/assets/css/plugins.min.css", "public/assets/fonts/icon/css/rt-icons.css", "public/assets/fonts/fontawesome/fontawesome.min.css"]) {
+for (const file of ["public/assets/css/style.css", "public/assets/css/plugins.min.css", "public/assets/fonts/icon/css/rt-icons.css", "public/assets/fonts/fontawesome/css/all.min.css"]) {
   for (const match of fs.readFileSync(file, "utf8").matchAll(/url\(["']?([^)'"\s]+)["']?\)/g)) {
     const url = match[1].split(/[?#]/)[0];
     if (!url || /^(data:|https?:|\/\/)/.test(url)) continue;

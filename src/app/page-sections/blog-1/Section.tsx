@@ -20,7 +20,7 @@ Search By Job Title
                   <div className={"position-relative"}>
                     <form action={"#"}>
                       <input type={"text"} id={"search"} placeholder={"Enter Type Of job"} required={true} />
-                      <i className={"fa-light fa-magnifying-glass"}>
+                      <i className={"fa-solid fa-magnifying-glass"}>
 
                       </i>
                     </form>

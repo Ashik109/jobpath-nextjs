@@ -54,7 +54,7 @@ Contact Us
               <ul className={"list-unstyled mb-3"}>
                 <li>
                   <a href={"#"}>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
 2715 Ash Dr. San Jose,USA
@@ -62,7 +62,7 @@ Contact Us
                 </li>
                 <li>
                   <a href={"callto:+880171234578"}>
-                    <i className={"fa-light fa-phone"}>
+                    <i className={"fa-solid fa-phone"}>
 
                     </i>
 +(61) 545-432-234
@@ -70,7 +70,7 @@ Contact Us
                 </li>
                 <li>
                   <a href={"mailto:jobpath@gmail.com"}>
-                    <i className={"fa-light fa-envelope"}>
+                    <i className={"fa-solid fa-envelope"}>
 
                     </i>
  jobpath@gmail.com

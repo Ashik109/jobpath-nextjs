@@ -204,7 +204,7 @@ export default function Dashboard() {
         <div className={"dash__content"}>
           <div className={"sidebar__menu d-md-block d-lg-none"}>
             <div className={"sidebar__action"}>
-              <i className={"fa-sharp fa-regular fa-bars"}>
+              <i className={"fa-solid fa-bars"}>
 
               </i>
  Sidebar
@@ -401,21 +401,21 @@ Featured
                     </div>
                     <div className={"d-flex gap-3 flex-wrap gap-lg-4 fw-medium"}>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Atlanta, USA
                                         
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light rt-briefcase"}>
+                        <i className={"rt-briefcase"}>
 
                         </i>
  Full Time
                                         
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-clock"}>
+                        <i className={"fa-solid fa-clock"}>
 
                         </i>
  30 Days Ago
@@ -437,7 +437,7 @@ Selling
                     </div>
                     <div className={"d-flex gap-3 flex-wrap"}>
                       <div className={"job__sallery d-flex gap-2 align-items-center"}>
-                        <i className={"fa-sharp rt-price-tag"}>
+                        <i className={"rt-price-tag"}>
 
                         </i>
  $500 
@@ -468,21 +468,21 @@ Featured
                     </div>
                     <div className={"d-flex gap-3 flex-wrap gap-lg-4 fw-medium"}>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Atlanta, USA
                                         
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light rt-briefcase"}>
+                        <i className={"rt-briefcase"}>
 
                         </i>
  Full Time
                                         
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-clock"}>
+                        <i className={"fa-solid fa-clock"}>
 
                         </i>
  30 Days Ago
@@ -501,7 +501,7 @@ Selling
                     </div>
                     <div className={"d-flex gap-3 flex-wrap"}>
                       <div className={"job__sallery d-flex gap-2 align-items-center"}>
-                        <i className={"fa-sharp rt-price-tag"}>
+                        <i className={"rt-price-tag"}>
 
                         </i>
  $500 
@@ -532,21 +532,21 @@ Urgent
                     </div>
                     <div className={"d-flex gap-3 flex-wrap gap-lg-4 fw-medium"}>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Atlanta, USA
                                         
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light rt-briefcase"}>
+                        <i className={"rt-briefcase"}>
 
                         </i>
  Full Time
                                         
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-clock"}>
+                        <i className={"fa-solid fa-clock"}>
 
                         </i>
  30 Days Ago
@@ -568,7 +568,7 @@ Selling
                     </div>
                     <div className={"d-flex gap-3 flex-wrap"}>
                       <div className={"job__sallery d-flex gap-2 align-items-center"}>
-                        <i className={"fa-sharp rt-price-tag"}>
+                        <i className={"rt-price-tag"}>
 
                         </i>
  $500 

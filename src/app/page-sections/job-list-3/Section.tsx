@@ -8,14 +8,14 @@ export default function Section() {
               <div className={"search__item"}>
                 <div className={"position-relative"}>
                   <input type={"text"} id={"search"} placeholder={"Enter Type Of job"} required={true} />
-                  <i className={"fa-light fa-magnifying-glass"}>
+                  <i className={"fa-solid fa-magnifying-glass"}>
 
                   </i>
                 </div>
               </div>
               <div className={"search__item"}>
                 <div className={"position-relative d-flex"}>
-                  <i className={"fa-light fa-location-dot"}>
+                  <i className={"fa-solid fa-location-dot"}>
 
                   </i>
                   <select className={"form-select"} tabIndex={0} name={"filter"} aria-label={"Search Location"} defaultValue={""}>
@@ -39,7 +39,7 @@ Rajshahi
               </div>
               <div className={"search__item"}>
                 <div className={"position-relative d-flex"}>
-                  <i className={"fa-light fa-briefcase"}>
+                  <i className={"fa-solid fa-briefcase"}>
 
                   </i>
                   <select className={"form-select"} tabIndex={0} name={"filter"} aria-label={"Choose a Category"} defaultValue={""}>
@@ -63,7 +63,7 @@ Freelancing
               </div>
               <div className={"search__item"}>
                 <div className={"position-relative d-flex"}>
-                  <i className={"fa-light fa-clock"}>
+                  <i className={"fa-solid fa-clock"}>
 
                   </i>
                   <select className={"form-select"} tabIndex={0} name={"filter"} aria-label={"Date Posted"} defaultValue={""}>

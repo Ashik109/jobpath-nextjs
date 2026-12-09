@@ -329,7 +329,7 @@ Contact Two
 Notification
                           </h6>
                           <a href={"#"}>
-                            <i className={"fa-light fa-gear"}>
+                            <i className={"fa-solid fa-gear"}>
 
                             </i>
                           </a>
@@ -408,7 +408,7 @@ Employer
                       </div>
                       <div className={"dropdown__option d-none d-xl-block"}>
                         <div className={"dropdown__icon "}>
-                          <i className={"fa-light fa-chevron-down"}>
+                          <i className={"fa-solid fa-chevron-down"}>
 
                           </i>
                         </div>
@@ -466,7 +466,7 @@ Delete Account
 Add A Job
                   </Link>
                   <button className={"d-md-block d-lg-none"} type={"button"} data-bs-toggle={"offcanvas"} data-bs-target={"#offcanvas"} aria-controls={"offcanvas"}>
-                    <i className={"fa-sharp fa-regular fa-bars"}>
+                    <i className={"fa-solid fa-bars"}>
 
                     </i>
                   </button>

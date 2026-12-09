@@ -19,7 +19,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200..800&display=swap" rel="stylesheet" />
         <link rel="stylesheet" href="/assets/fonts/icon/css/rt-icons.css" />
-        <link rel="stylesheet" href="/assets/fonts/fontawesome/fontawesome.min.css" />
+        <link rel="stylesheet" href="/assets/fonts/fontawesome/css/all.min.css" />
         <link rel="stylesheet" href="/assets/css/plugins.min.css" />
         <link rel="stylesheet" href="/assets/css/style.css" />
       </head>

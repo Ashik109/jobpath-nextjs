@@ -17,12 +17,12 @@ From entry-level positions to executive roles browse through.
           </div>
           <div className={"rts__slider__control style-gray align-items-end position-relative position-md-absolute bottom-md-0 right-md-0 z-3 d-none d-md-flex gap-2 px-md-0  max-contnet"}>
             <div className={"rts__slide__next slider__btn"}>
-              <i className={"fa-sharp fa-solid fa-chevron-left"}>
+              <i className={"fa-solid fa-chevron-left"}>
 
               </i>
             </div>
             <div className={"rts__slide__prev slider__btn"}>
-              <i className={"fa-sharp fa-solid fa-chevron-right"}>
+              <i className={"fa-solid fa-chevron-right"}>
 
               </i>
             </div>
@@ -44,14 +44,14 @@ Featured
                 </div>
                 <div className={"d-flex gap-3 mt-4 flex-wrap"}>
                   <div className={"d-flex gap-2 align-items-center font-sm"}>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                                     
                   </div>
                   <div className={"d-flex gap-2 align-items-center font-sm"}>
-                    <i className={"fa-light fa-briefcase"}>
+                    <i className={"fa-solid fa-briefcase"}>
 
                     </i>
  Full Time
@@ -92,14 +92,14 @@ Featured
                 </div>
                 <div className={"d-flex gap-3 mt-4 flex-wrap"}>
                   <div className={"d-flex gap-2 align-items-center font-sm"}>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                                     
                   </div>
                   <div className={"d-flex gap-2 align-items-center font-sm"}>
-                    <i className={"fa-light fa-briefcase"}>
+                    <i className={"fa-solid fa-briefcase"}>
 
                     </i>
  Full Time
@@ -140,14 +140,14 @@ Featured
                 </div>
                 <div className={"d-flex gap-3 mt-4 flex-wrap"}>
                   <div className={"d-flex gap-2 align-items-center font-sm"}>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                                     
                   </div>
                   <div className={"d-flex gap-2 align-items-center font-sm"}>
-                    <i className={"fa-light fa-briefcase"}>
+                    <i className={"fa-solid fa-briefcase"}>
 
                     </i>
  Full Time
@@ -192,14 +192,14 @@ Urgent
                 </div>
                 <div className={"d-flex gap-3 mt-4 flex-wrap"}>
                   <div className={"d-flex gap-2 align-items-center font-sm"}>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                                     
                   </div>
                   <div className={"d-flex gap-2 align-items-center font-sm"}>
-                    <i className={"fa-light fa-briefcase"}>
+                    <i className={"fa-solid fa-briefcase"}>
 
                     </i>
  Full Time

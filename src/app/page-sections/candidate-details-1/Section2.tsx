@@ -34,14 +34,14 @@ UI Designer
                     </div>
                     <div className={"d-flex gap-3 flex-wrap gap-lg-4 fw-medium"}>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
                                         
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light rt-briefcase"}>
+                        <i className={"rt-briefcase"}>
 
                         </i>
  Full Time
@@ -84,14 +84,14 @@ Produc t Manager
                     </div>
                     <div className={"d-flex gap-3 flex-wrap gap-lg-4 fw-medium"}>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
                                         
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light rt-briefcase"}>
+                        <i className={"rt-briefcase"}>
 
                         </i>
  Full Time
@@ -134,14 +134,14 @@ Digital Marketer
                     </div>
                     <div className={"d-flex gap-3 flex-wrap gap-lg-4 fw-medium"}>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
                                         
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light rt-briefcase"}>
+                        <i className={"rt-briefcase"}>
 
                         </i>
  Full Time

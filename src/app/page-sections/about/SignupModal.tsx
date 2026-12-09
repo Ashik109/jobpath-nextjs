@@ -9,7 +9,7 @@ export default function SignupModal() {
 Create A Free Account
               </h6>
               <button type={"button"} data-bs-dismiss={"modal"} aria-label={"Close"}>
-                <i className={"fa-regular fa-xmark text-primary"}>
+                <i className={"fa-solid fa-xmark text-primary"}>
 
                 </i>
               </button>
@@ -21,7 +21,7 @@ Choose your Account Type
             </div>
             <div className={"tab__switch flex-wrap flex-sm-nowrap nav-tab mt-30 mb-30"}>
               <button className={"rts__btn nav-link  active"}>
-                <i className={"fa-light fa-user"}>
+                <i className={"fa-solid fa-user"}>
 
                 </i>
 Candidate
@@ -40,7 +40,7 @@ Your Name
                 </label>
                 <div className={"position-relative"}>
                   <input type={"text"} name={"sname"} id={"sname"} placeholder={"Candidate"} required={true} />
-                  <i className={"fa-light fa-user icon"}>
+                  <i className={"fa-solid fa-user icon"}>
 
                   </i>
                 </div>
@@ -51,7 +51,7 @@ Your Email
                 </label>
                 <div className={"position-relative"}>
                   <input type={"email"} name={"signemail"} id={"signemail"} placeholder={"Enter your email"} required={true} />
-                  <i className={"fa-sharp fa-light fa-envelope icon"}>
+                  <i className={"fa-solid fa-envelope icon"}>
 
                   </i>
                 </div>
@@ -62,7 +62,7 @@ Password
                 </label>
                 <div className={"position-relative"}>
                   <input type={"password"} name={"spassword"} id={"spassword"} placeholder={"Enter your password"} required={true} />
-                  <i className={"fa-light fa-lock icon"}>
+                  <i className={"fa-solid fa-lock icon"}>
 
                   </i>
                 </div>

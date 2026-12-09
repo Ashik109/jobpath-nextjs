@@ -211,7 +211,7 @@ export default function Dashboard() {
         <div className={"dash__content "}>
           <div className={"sidebar__menu d-md-block d-lg-none"}>
             <div className={"sidebar__action"}>
-              <i className={"fa-sharp fa-regular fa-bars"}>
+              <i className={"fa-solid fa-bars"}>
 
               </i>
  Sidebar
@@ -222,7 +222,7 @@ export default function Dashboard() {
               <div className={"search__job"}>
                 <div className={"position-relative"}>
                   <input type={"text"} id={"search"} placeholder={"Find Top Employer"} required={true} />
-                  <i className={"fa-light fa-magnifying-glass"}>
+                  <i className={"fa-solid fa-magnifying-glass"}>
 
                   </i>
                 </div>
@@ -268,13 +268,13 @@ Senior UI Designer, Apple
                     </Link>
                     <div className={"content__info"}>
                       <span>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
                       </span>
                       <span>
-                        <i className={"fa-light fa-briefcase"}>
+                        <i className={"fa-solid fa-briefcase"}>
 
                         </i>
 Full Time
@@ -285,7 +285,7 @@ Full Time
                 <div className={"middle__content "}>
                   <div className={"job__post"}>
                     <div className={"icon__text"}>
-                      <i className={"fa-light fa-clock"}>
+                      <i className={"fa-solid fa-clock"}>
 
                       </i>
                     </div>
@@ -352,13 +352,13 @@ Software Engineer, Google
                     </Link>
                     <div className={"content__info"}>
                       <span>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
                       </span>
                       <span>
-                        <i className={"fa-light fa-briefcase"}>
+                        <i className={"fa-solid fa-briefcase"}>
 
                         </i>
 Full Time
@@ -369,7 +369,7 @@ Full Time
                 <div className={"middle__content "}>
                   <div className={"job__post"}>
                     <div className={"icon__text"}>
-                      <i className={"fa-light fa-clock"}>
+                      <i className={"fa-solid fa-clock"}>
 
                       </i>
                     </div>
@@ -436,13 +436,13 @@ Web developer, Upwork
                     </Link>
                     <div className={"content__info"}>
                       <span>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
                       </span>
                       <span>
-                        <i className={"fa-light fa-briefcase"}>
+                        <i className={"fa-solid fa-briefcase"}>
 
                         </i>
 Full Time
@@ -453,7 +453,7 @@ Full Time
                 <div className={"middle__content "}>
                   <div className={"job__post"}>
                     <div className={"icon__text"}>
-                      <i className={"fa-light fa-clock"}>
+                      <i className={"fa-solid fa-clock"}>
 
                       </i>
                     </div>
@@ -520,13 +520,13 @@ Senior UX Designer, Microsoft
                     </Link>
                     <div className={"content__info"}>
                       <span>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
                       </span>
                       <span>
-                        <i className={"fa-light fa-briefcase"}>
+                        <i className={"fa-solid fa-briefcase"}>
 
                         </i>
 Full Time
@@ -537,7 +537,7 @@ Full Time
                 <div className={"middle__content "}>
                   <div className={"job__post"}>
                     <div className={"icon__text"}>
-                      <i className={"fa-light fa-clock"}>
+                      <i className={"fa-solid fa-clock"}>
 
                       </i>
                     </div>
@@ -604,13 +604,13 @@ Digital Marketing, Facebook
                     </Link>
                     <div className={"content__info"}>
                       <span>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
                       </span>
                       <span>
-                        <i className={"fa-light fa-briefcase"}>
+                        <i className={"fa-solid fa-briefcase"}>
 
                         </i>
 Full Time
@@ -621,7 +621,7 @@ Full Time
                 <div className={"middle__content "}>
                   <div className={"job__post"}>
                     <div className={"icon__text"}>
-                      <i className={"fa-light fa-clock"}>
+                      <i className={"fa-solid fa-clock"}>
 
                       </i>
                     </div>

@@ -214,7 +214,7 @@ export default function Dashboard() {
         <div className={"dash__content"}>
           <div className={"sidebar__menu d-md-block d-lg-none"}>
             <div className={"sidebar__action"}>
-              <i className={"fa-sharp fa-regular fa-bars"}>
+              <i className={"fa-solid fa-bars"}>
 
               </i>
  Sidebar
@@ -442,7 +442,7 @@ UX Designer
                   </div>
                   <div className={"author__info__list"}>
                     <span>
-                      <i className={"fa-light fa-clock"}>
+                      <i className={"fa-solid fa-clock"}>
 
                       </i>
  1 Year Ago
@@ -535,7 +535,7 @@ Web Designer
                   </div>
                   <div className={"author__info__list"}>
                     <span>
-                      <i className={"fa-light fa-clock"}>
+                      <i className={"fa-solid fa-clock"}>
 
                       </i>
  2 Month Ago
@@ -628,7 +628,7 @@ Soft Engineer
                   </div>
                   <div className={"author__info__list"}>
                     <span>
-                      <i className={"fa-light fa-clock"}>
+                      <i className={"fa-solid fa-clock"}>
 
                       </i>
  6 Month Ago

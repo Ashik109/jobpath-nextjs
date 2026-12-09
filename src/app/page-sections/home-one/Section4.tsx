@@ -31,14 +31,14 @@ Featured
               </div>
               <div className={"d-flex gap-3 mt-4 flex-wrap"}>
                 <div className={"d-flex gap-1 align-items-center"}>
-                  <i className={"fa-light fa-location-dot"}>
+                  <i className={"fa-solid fa-location-dot"}>
 
                   </i>
  Newyork, USA
                                 
                 </div>
                 <div className={"d-flex gap-1 align-items-center"}>
-                  <i className={"fa-light fa-briefcase"}>
+                  <i className={"fa-solid fa-briefcase"}>
 
                   </i>
  Full Time
@@ -82,14 +82,14 @@ web ui
               </div>
               <div className={"d-flex gap-3 mt-4 flex-wrap"}>
                 <div className={"d-flex gap-1 align-items-center"}>
-                  <i className={"fa-light fa-location-dot"}>
+                  <i className={"fa-solid fa-location-dot"}>
 
                   </i>
  Newyork, USA
                                 
                 </div>
                 <div className={"d-flex gap-1 align-items-center"}>
-                  <i className={"fa-light fa-briefcase"}>
+                  <i className={"fa-solid fa-briefcase"}>
 
                   </i>
  Full Time
@@ -133,14 +133,14 @@ web ui
               </div>
               <div className={"d-flex gap-3 mt-4 flex-wrap"}>
                 <div className={"d-flex gap-1 align-items-center"}>
-                  <i className={"fa-light fa-location-dot"}>
+                  <i className={"fa-solid fa-location-dot"}>
 
                   </i>
  Newyork, USA
                                 
                 </div>
                 <div className={"d-flex gap-1 align-items-center"}>
-                  <i className={"fa-light fa-briefcase"}>
+                  <i className={"fa-solid fa-briefcase"}>
 
                   </i>
  Full Time
@@ -186,14 +186,14 @@ Upcoming
               </div>
               <div className={"d-flex gap-3 mt-4 flex-wrap"}>
                 <div className={"d-flex gap-1 align-items-center"}>
-                  <i className={"fa-light fa-location-dot"}>
+                  <i className={"fa-solid fa-location-dot"}>
 
                   </i>
  Newyork, USA
                                 
                 </div>
                 <div className={"d-flex gap-1 align-items-center"}>
-                  <i className={"fa-light fa-briefcase"}>
+                  <i className={"fa-solid fa-briefcase"}>
 
                   </i>
  Full Time
@@ -237,14 +237,14 @@ web ui
               </div>
               <div className={"d-flex gap-3 mt-4 flex-wrap"}>
                 <div className={"d-flex gap-1 align-items-center"}>
-                  <i className={"fa-light fa-location-dot"}>
+                  <i className={"fa-solid fa-location-dot"}>
 
                   </i>
  Newyork, USA
                                 
                 </div>
                 <div className={"d-flex gap-1 align-items-center"}>
-                  <i className={"fa-light fa-briefcase"}>
+                  <i className={"fa-solid fa-briefcase"}>
 
                   </i>
  Full Time
@@ -290,14 +290,14 @@ Featured
               </div>
               <div className={"d-flex gap-3 mt-4 flex-wrap"}>
                 <div className={"d-flex gap-1 align-items-center"}>
-                  <i className={"fa-light fa-location-dot"}>
+                  <i className={"fa-solid fa-location-dot"}>
 
                   </i>
  Newyork, USA
                                 
                 </div>
                 <div className={"d-flex gap-1 align-items-center"}>
-                  <i className={"fa-light fa-briefcase"}>
+                  <i className={"fa-solid fa-briefcase"}>
 
                   </i>
  Full Time

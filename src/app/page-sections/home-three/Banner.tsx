@@ -25,7 +25,7 @@ export default function Banner() {
                   <div className={"input-group flex-md-nowrap d-flex gap-4"}>
                     <div className={"single__input d-flex flex-column"}>
                       <input type={"text"} placeholder={"Enter Type of job"} />
-                      <div className={"search__icon fa-light fa-magnifying-glass"}>
+                      <div className={"search__icon fa-solid fa-magnifying-glass"}>
 
                       </div>
                     </div>
@@ -47,7 +47,7 @@ Chittagong
 Rajshahi
                         </option>
                       </select>
-                      <div className={"fa-sharp fa-thin fa-location-dot location__icon"}>
+                      <div className={"fa-solid fa-location-dot location__icon"}>
 
                       </div>
                     </div>

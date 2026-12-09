@@ -17,7 +17,7 @@ export default function Employer2Grid({ record }: { record: DetailRecord }) {
       </p>
       <div className={"d-flex justify-content-center gap-3 mt-3"}>
         <div className={"d-flex gap-2 align-items-center"}>
-          <i className={"fa-light fa-location-dot"}>
+          <i className={"fa-solid fa-location-dot"}>
 
           </i>
 {record.location}

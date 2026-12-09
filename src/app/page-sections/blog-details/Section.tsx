@@ -15,7 +15,7 @@ What you’ll learn
               <div className={"rts__listing is__3 "}>
                 <div className={"single__listing d-flex align-items-center gap-4"}>
                   <span className={"icon"}>
-                    <i className={"fa-regular fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
                   </span>
@@ -25,7 +25,7 @@ Design 3 different logos.
                 </div>
                 <div className={"single__listing d-flex align-items-center gap-4"}>
                   <span className={"icon"}>
-                    <i className={"fa-regular fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
                   </span>
@@ -35,7 +35,7 @@ Reach 100s contacts
                 </div>
                 <div className={"single__listing d-flex align-items-center gap-4"}>
                   <span className={"icon"}>
-                    <i className={"fa-regular fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
                   </span>
@@ -45,7 +45,7 @@ Quality Job
                 </div>
                 <div className={"single__listing d-flex align-items-center gap-4"}>
                   <span className={"icon"}>
-                    <i className={"fa-regular fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
                   </span>
@@ -55,7 +55,7 @@ Work with colors &amp; fonts.
                 </div>
                 <div className={"single__listing d-flex align-items-center gap-4"}>
                   <span className={"icon"}>
-                    <i className={"fa-regular fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
                   </span>
@@ -65,7 +65,7 @@ Internation job
                 </div>
                 <div className={"single__listing d-flex align-items-center gap-4"}>
                   <span className={"icon"}>
-                    <i className={"fa-regular fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
                   </span>
@@ -203,7 +203,7 @@ Name
                       </label>
                       <div className={"position-relative"}>
                         <input type={"text"} id={"name"} placeholder={"Your Name"} />
-                        <i className={"fa-light fa-user"}>
+                        <i className={"fa-solid fa-user"}>
 
                         </i>
                       </div>
@@ -227,7 +227,7 @@ Your Comment
                     <textarea name={"message"} id={"message"} placeholder={"Message"}>
 
                     </textarea>
-                    <i className={"fa-thin fa-comment-lines"}>
+                    <i className={"fa-solid fa-comment-dots"}>
 
                     </i>
                   </div>

@@ -34,7 +34,7 @@ Ui Designer
               </div>
               <div className={"d-flex gap-4 align-items-center flex-wrap"}>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-location-dot text-dark"}>
+                  <i className={"fa-solid fa-location-dot text-dark"}>
 
                   </i>
  Newyork, USA
@@ -63,7 +63,7 @@ Ui Designer
               </div>
               <div className={"d-flex gap-4 align-items-center flex-wrap"}>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-location-dot text-dark"}>
+                  <i className={"fa-solid fa-location-dot text-dark"}>
 
                   </i>
  Newyork, USA
@@ -92,7 +92,7 @@ Web Developer
               </div>
               <div className={"d-flex gap-4 align-items-center flex-wrap"}>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-location-dot text-dark"}>
+                  <i className={"fa-solid fa-location-dot text-dark"}>
 
                   </i>
  Newyork, USA
@@ -121,7 +121,7 @@ Ui Designer
               </div>
               <div className={"d-flex gap-4 align-items-center flex-wrap"}>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-location-dot text-dark"}>
+                  <i className={"fa-solid fa-location-dot text-dark"}>
 
                   </i>
  Newyork, USA

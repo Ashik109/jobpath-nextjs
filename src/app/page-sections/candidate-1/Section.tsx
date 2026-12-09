@@ -14,7 +14,7 @@ Search By Job Title
                   </label>
                   <div className={"position-relative"}>
                     <input type={"text"} id={"search"} placeholder={"Enter Type Of job"} required={true} />
-                    <i className={"fa-light fa-magnifying-glass"}>
+                    <i className={"fa-solid fa-magnifying-glass"}>
 
                     </i>
                   </div>
@@ -41,7 +41,7 @@ Chittagong
 Rajshahi
                       </option>
                     </select>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
                   </div>
@@ -276,7 +276,7 @@ Job Alert
                   </label>
                   <div className={"position-relative"}>
                     <input type={"text"} id={"alert"} placeholder={"Enter Type Of job"} />
-                    <i className={"fa-light fa-magnifying-glass"}>
+                    <i className={"fa-solid fa-magnifying-glass"}>
 
                     </i>
                   </div>

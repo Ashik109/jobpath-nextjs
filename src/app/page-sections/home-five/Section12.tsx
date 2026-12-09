@@ -14,7 +14,7 @@ Join Us Today And Take The First Step Towards Your Dream Job
               <form action={"#"} className={"d-flex align-items-center justify-content-between mt-4 newsletter"} data-aos="fade-up">
                 <input className={"rounded-1 border"} type={"email"} name={"cemail"} id={"cemail"} placeholder={"Enter your email"} required={true} />
                 <span className={"position-absolute text-primary left-20 "}>
-                  <i className={"fa-sharp fa-light fa-envelope"}>
+                  <i className={"fa-solid fa-envelope"}>
 
                   </i>
                 </span>

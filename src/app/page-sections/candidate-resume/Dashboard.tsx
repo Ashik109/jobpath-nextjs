@@ -202,7 +202,7 @@ export default function Dashboard() {
         <div className={"dash__content "}>
           <div className={"sidebar__menu d-md-block d-lg-none"}>
             <div className={"sidebar__action"}>
-              <i className={"fa-sharp fa-regular fa-bars"}>
+              <i className={"fa-solid fa-bars"}>
 
               </i>
  Sidebar
@@ -233,7 +233,7 @@ Award
                 <div className={"select__image"}>
                   <label htmlFor={"file"} className={"file-upload__label__two"}>
                     <span>
-                      <i className={"fa-light fa-file-arrow-up"}>
+                      <i className={"fa-solid fa-file-arrow-up"}>
 
                       </i>
                       <b>
@@ -258,7 +258,7 @@ Click To Upload
 Resume
                       </span>
                       <span>
-                        <i className={"fa-regular fa-xmark"}>
+                        <i className={"fa-solid fa-xmark"}>
 
                         </i>
                       </span>
@@ -275,7 +275,7 @@ Resume
 Cover Letter
                       </span>
                       <span>
-                        <i className={"fa-regular fa-xmark"}>
+                        <i className={"fa-solid fa-xmark"}>
 
                         </i>
                       </span>
@@ -550,7 +550,7 @@ Skill &amp; Experience
 HTML
                   </span>
                   <span>
-                    <i className={"fa-regular fa-xmark"}>
+                    <i className={"fa-solid fa-xmark"}>
 
                     </i>
                   </span>
@@ -560,7 +560,7 @@ HTML
 C++
                   </span>
                   <span>
-                    <i className={"fa-regular fa-xmark"}>
+                    <i className={"fa-solid fa-xmark"}>
 
                     </i>
                   </span>
@@ -570,7 +570,7 @@ C++
 Wordpress
                   </span>
                   <span>
-                    <i className={"fa-regular fa-xmark"}>
+                    <i className={"fa-solid fa-xmark"}>
 
                     </i>
                   </span>
@@ -580,7 +580,7 @@ Wordpress
 JQuery
                   </span>
                   <span>
-                    <i className={"fa-regular fa-xmark"}>
+                    <i className={"fa-solid fa-xmark"}>
 
                     </i>
                   </span>
@@ -590,7 +590,7 @@ JQuery
 Website Development
                   </span>
                   <span>
-                    <i className={"fa-regular fa-xmark"}>
+                    <i className={"fa-solid fa-xmark"}>
 
                     </i>
                   </span>
@@ -600,7 +600,7 @@ Website Development
 Figma
                   </span>
                   <span>
-                    <i className={"fa-regular fa-xmark"}>
+                    <i className={"fa-solid fa-xmark"}>
 
                     </i>
                   </span>
@@ -610,14 +610,14 @@ Figma
 CSS
                   </span>
                   <span>
-                    <i className={"fa-regular fa-xmark"}>
+                    <i className={"fa-solid fa-xmark"}>
 
                     </i>
                   </span>
                 </li>
                 <li>
                   <span className={"skill__item__add"}>
-                    <i className={"fa-regular fa-plus"}>
+                    <i className={"fa-solid fa-plus"}>
 
                     </i>
                   </span>

@@ -76,7 +76,7 @@ Internship
                     </div>
                   </div>
                   <button type={"submit"} className={"rts__btn gap-2 fill__btn job__search"} aria-label={"Search"}>
-                    <i className={"fa-light fa-magnifying-glass"}>
+                    <i className={"fa-solid fa-magnifying-glass"}>
 
                     </i>
  Search Job

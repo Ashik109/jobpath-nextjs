@@ -16,7 +16,7 @@ Looking for your next career opportunity. Look no further
           <div className={"d-flex align-items-end max-content"}>
             <a href={"#"} className={"view__all text-dark d-flex gap-2 align-items-center"}>
 View All 
-              <i className={"fa-regular fa-arrow-right"}>
+              <i className={"fa-solid fa-arrow-right"}>
 
               </i>
             </a>

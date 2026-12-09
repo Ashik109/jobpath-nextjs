@@ -164,7 +164,7 @@ Your Message
                   <textarea name={"message"} id={"message"} placeholder={"Message"}>
 
                   </textarea>
-                  <i className={"fa-thin fa-comment-lines"}>
+                  <i className={"fa-solid fa-comment-dots"}>
 
                   </i>
                 </div>
@@ -173,19 +173,19 @@ Your Message
 Your Rating 
                   </span>
                   <div className={"rating"}>
-                    <i className={"fa-sharp fa-solid fa-star"}>
+                    <i className={"fa-solid fa-star"}>
 
                     </i>
-                    <i className={"fa-sharp fa-solid fa-star"}>
+                    <i className={"fa-solid fa-star"}>
 
                     </i>
-                    <i className={"fa-sharp fa-solid fa-star"}>
+                    <i className={"fa-solid fa-star"}>
 
                     </i>
-                    <i className={"fa-sharp fa-solid fa-star"}>
+                    <i className={"fa-solid fa-star"}>
 
                     </i>
-                    <i className={"fa-solid fa-star-sharp-half-stroke"}>
+                    <i className={"fa-solid fa-star-half-stroke"}>
 
                     </i>
                   </div>
@@ -245,7 +245,7 @@ Job Overview
                   </li>
                   <li className={"d-flex flex-wrap gap-3 gap-sm-0 align-items-center justify-content-between"}>
                     <span className={"left-text"}>
-                      <i className={"fa-sharp fa-thin fa-location-dot"}>
+                      <i className={"fa-solid fa-location-dot"}>
 
                       </i>
  Location
@@ -321,7 +321,7 @@ Your Message
                   <textarea name={"message"} id={"gmessage"} placeholder={"Message"}>
 
                   </textarea>
-                  <i className={"fa-thin fa-comment-lines"}>
+                  <i className={"fa-solid fa-comment-dots"}>
 
                   </i>
                 </div>

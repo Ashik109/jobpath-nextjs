@@ -202,7 +202,7 @@ export default function Dashboard() {
         <div className={"dash__content "}>
           <div className={"sidebar__menu d-md-block d-lg-none"}>
             <div className={"sidebar__action"}>
-              <i className={"fa-sharp fa-regular fa-bars"}>
+              <i className={"fa-solid fa-bars"}>
 
               </i>
  Sidebar
@@ -234,7 +234,7 @@ Upload New Photo
                   <input type={"file"} className={"file-upload__input"} id={"file"} />
                 </div>
                 <div className={"delete__data"}>
-                  <i className={"fa-light fa-trash-can"}>
+                  <i className={"fa-solid fa-trash-can"}>
 
                   </i>
                 </div>

@@ -202,7 +202,7 @@ export default function Dashboard() {
         <div className={"dash__content "}>
           <div className={"sidebar__menu d-md-block d-lg-none"}>
             <div className={"sidebar__action"}>
-              <i className={"fa-sharp fa-regular fa-bars"}>
+              <i className={"fa-solid fa-bars"}>
 
               </i>
  Sidebar
@@ -219,7 +219,7 @@ Active Users
               <div className={"search__job"}>
                 <div className={"position-relative"}>
                   <input type={"text"} id={"search"} placeholder={"Find Top Employer"} required={true} />
-                  <i className={"fa-light fa-magnifying-glass"}>
+                  <i className={"fa-solid fa-magnifying-glass"}>
 
                   </i>
                 </div>
@@ -356,7 +356,7 @@ you: ??
                 <div className={"search__job"}>
                   <div className={"position-relative"}>
                     <input type={"text"} id={"search"} placeholder={"Find Top Employer"} required={true} />
-                    <i className={"fa-light fa-magnifying-glass"}>
+                    <i className={"fa-solid fa-magnifying-glass"}>
 
                     </i>
                   </div>

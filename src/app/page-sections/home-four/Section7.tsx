@@ -64,12 +64,12 @@ From entry-level positions to executive roles browse through.
             </div>
             <div className={"rts__slider__control is__home__four__testimonial d-none d-lg-flex z-3 w-100 justify-content-between g-0 position-absolute top-50  translate-middle-y"}>
               <div className={"rts__slide__next slider__btn"}>
-                <i className={"fa-sharp fa-light fa-arrow-left-long"}>
+                <i className={"fa-solid fa-arrow-left-long"}>
 
                 </i>
               </div>
               <div className={"rts__slide__prev slider__btn"}>
-                <i className={"fa-sharp fa-light fa-arrow-right-long"}>
+                <i className={"fa-solid fa-arrow-right-long"}>
 
                 </i>
               </div>

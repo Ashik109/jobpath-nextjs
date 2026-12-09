@@ -24,7 +24,7 @@ export default function Section7() {
               </div>
               <a href={"#"} className={"rts__btn common__btn he-3 fill__btn mt-50 z-2"}>
 Apply For a Job 
-                <i className={"fa-regular fa-arrow-right"}>
+                <i className={"fa-solid fa-arrow-right"}>
 
                 </i>
               </a>

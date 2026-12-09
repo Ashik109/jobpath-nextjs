@@ -16,14 +16,14 @@ function ResultCard({ record, list }: { record: DetailRecord; list?: boolean }) 
     <div className="blog__meta">
       <div className="blog__meta__info d-flex gap-3 my-3"><span>{record.date}</span><span>{record.author}</span></div>
       <Link href={href} className="h6 fw-semibold">{record.title}</Link>
-      <Link href={href} className="readmore__btn d-flex mt-3 gap-2 align-items-center">Read More <i className="fa-light fa-arrow-right" /></Link>
+      <Link href={href} className="readmore__btn d-flex mt-3 gap-2 align-items-center">Read More <i className="fa-solid fa-arrow-right" /></Link>
     </div>
   </article>;
   if (record.kind === "candidate") return <article className={`rts__author__card style__default d-flex gap-3 ${list ? "flex-row align-items-center" : "flex-column align-items-center text-center"}`}>
     <Link className="author_icon" href={href}><img src={record.image} alt={record.title} width={80} height={80} className="rounded-circle" /></Link>
     <div className="job__meta w-100 d-flex flex-column gap-3">
       <div><Link href={href} className="job__title h6 mb-0">{record.title}</Link><p className="mt-2 mb-0">{record.category}</p></div>
-      <div className="d-flex gap-3 flex-wrap"><span><i className="fa-light fa-location-dot" /> {record.location}</span><span>{record.employmentType}</span></div>
+      <div className="d-flex gap-3 flex-wrap"><span><i className="fa-solid fa-location-dot" /> {record.location}</span><span>{record.employmentType}</span></div>
       <div className="job__tags d-flex flex-wrap gap-2">{record.tags.map((tag, tagIndex) => <span className="job__tag" key={`${tag}-${tagIndex}`}>{tag}</span>)}</div>
       <Link href={href} className="rts__btn no__fill__btn">View Profile</Link>
     </div>

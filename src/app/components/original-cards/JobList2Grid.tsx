@@ -14,13 +14,13 @@ export default function JobList2Grid({ record }: { record: DetailRecord }) {
       </div>
       <div className={"d-flex gap-3 flex-wrap mt-4"}>
         <div className={"d-flex gap-1 align-items-center"}>
-          <i className={"fa-light fa-location-dot"}>
+          <i className={"fa-solid fa-location-dot"}>
 
           </i>
 {record.location}
         </div>
         <div className={"d-flex gap-1 align-items-center"}>
-          <i className={"fa-light fa-briefcase"}>
+          <i className={"fa-solid fa-briefcase"}>
 
           </i>
 {record.employmentType}

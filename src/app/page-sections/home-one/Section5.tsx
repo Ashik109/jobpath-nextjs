@@ -21,7 +21,7 @@ Whether you're an experienced professional or a fresh graduate eager to dive int
               <div className={"mt-40 rts__listing"}>
                 <div className={"single__listing d-flex align-items-center gap-4"}>
                   <span className={"icon"}>
-                    <i className={"fa-regular fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
                   </span>
@@ -31,7 +31,7 @@ Quality Job
                 </div>
                 <div className={"single__listing d-flex align-items-center gap-4"}>
                   <span className={"icon"}>
-                    <i className={"fa-regular fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
                   </span>
@@ -41,7 +41,7 @@ Reach 100s contacts
                 </div>
                 <div className={"single__listing d-flex align-items-center gap-4"}>
                   <span className={"icon"}>
-                    <i className={"fa-regular fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
                   </span>
@@ -51,7 +51,7 @@ No Extra Charge
                 </div>
                 <div className={"single__listing d-flex align-items-center gap-4"}>
                   <span className={"icon"}>
-                    <i className={"fa-regular fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
                   </span>
@@ -62,7 +62,7 @@ Internation job
               </div>
               <Link href={"/job-list-2"} className={"rts__btn common__btn  fill__btn mt-50"} prefetch={false}>
 Explore More 
-                <i className={"fa-regular fa-arrow-right"}>
+                <i className={"fa-solid fa-arrow-right"}>
 
                 </i>
               </Link>

@@ -203,7 +203,7 @@ export default function Dashboard() {
         <div className={"dash__content "}><SavedRecords group="following" />
           <div className={"sidebar__menu d-md-block d-lg-none"}>
             <div className={"sidebar__action"}>
-              <i className={"fa-sharp fa-regular fa-bars"}>
+              <i className={"fa-solid fa-bars"}>
 
               </i>
  Sidebar
@@ -214,7 +214,7 @@ export default function Dashboard() {
               <div className={"search__job"}>
                 <div className={"position-relative"}>
                   <input type={"text"} id={"search"} placeholder={"Find Top Employer"} required={true} />
-                  <i className={"fa-light fa-magnifying-glass"}>
+                  <i className={"fa-solid fa-magnifying-glass"}>
 
                   </i>
                 </div>
@@ -259,7 +259,7 @@ Apple.com
                     </Link>
                     <div className={"content__info"}>
                       <span>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
@@ -295,7 +295,7 @@ Apple.com
                     </Link>
                     <div className={"content__info"}>
                       <span>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
@@ -331,7 +331,7 @@ Upwork Inc
                     </Link>
                     <div className={"content__info"}>
                       <span>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
@@ -367,7 +367,7 @@ microsoft.com
                     </Link>
                     <div className={"content__info"}>
                       <span>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
@@ -403,7 +403,7 @@ Facebook Inc
                     </Link>
                     <div className={"content__info"}>
                       <span>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
 Hacker Street, USA

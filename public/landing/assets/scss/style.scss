@@ -26,7 +26,7 @@
   --font-primary: "Plus Jakarta Sans", sans-serif;
   --font-secondary: "Plus Jakarta Sans", sans-serif;
   --font-third: "Plus Jakarta Sans", sans-serif;
-  --font-three: "Font Awesome 6 Pro";
+
   --font-size-b1: 16px;
   --font-size-b2: 16px;
   --font-size-b3: 22px;
@@ -3703,7 +3703,7 @@ body{
 .accordion-item .accordion-header::after {
   content: "+";
   position: absolute;
-  font-family: "Font Awesome 6";
+
   right: 20px;
   top: 0;
   font-weight: bold;

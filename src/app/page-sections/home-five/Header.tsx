@@ -320,7 +320,7 @@ Contact Two
 Add Job
                   </Link>
                   <button className={"d-md-block d-lg-none rounded-0"} type={"button"} data-bs-toggle={"offcanvas"} data-bs-target={"#offcanvas"} aria-controls={"offcanvas"}>
-                    <i className={"fa-sharp fa-regular fa-bars"}>
+                    <i className={"fa-solid fa-bars"}>
 
                     </i>
                   </button>

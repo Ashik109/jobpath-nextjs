@@ -60,12 +60,12 @@ Web Developer
           </div>
           <div className={"rts__slider__control d-none d-sm-flex d-flex gap-2 max-content position-absolute z-3 end-0 bottom-0"}>
             <div className={"rts__slide__next slider__btn"}>
-              <i className={"fa-sharp fa-solid fa-chevron-left"}>
+              <i className={"fa-solid fa-chevron-left"}>
 
               </i>
             </div>
             <div className={"rts__slide__prev slider__btn"}>
-              <i className={"fa-sharp fa-solid fa-chevron-right"}>
+              <i className={"fa-solid fa-chevron-right"}>
 
               </i>
             </div>

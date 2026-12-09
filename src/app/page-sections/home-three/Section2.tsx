@@ -23,7 +23,7 @@ Applicants
                   <div className={"single__list"}>
                     <img src={"/assets/img/author/4.svg"} alt={""} />
                     <div className={"icon-plus"}>
-                      <i className={"fa-sharp fa-solid fa-plus"}>
+                      <i className={"fa-solid fa-plus"}>
 
                       </i>
                     </div>

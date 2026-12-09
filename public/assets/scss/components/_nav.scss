@@ -79,7 +79,8 @@
           &::before {
             position: absolute;
             content: "\f078";
-            font-family: var(--fontawesome-pro);
+            font-family: var(--fontawesome-free);
+            font-weight: 900;
             top: 50%;
             right: -15px;
             transform: translateY(-50%);
@@ -90,7 +91,8 @@
           &:hover {
             &::before {
               content: "\f077";
-              font-family: var(--fontawesome-pro);
+              font-family: var(--fontawesome-free);
+              font-weight: 900;
               transition: var(--transition);
               color: var(--rts-button-1);
             }
@@ -136,7 +138,8 @@
               &::before {
                 position: absolute;
                 content: "\f054";
-                font-family: var(--fontawesome-pro);
+                font-family: var(--fontawesome-free);
+                font-weight: 900;
                 top: 50%;
                 right: 25px;
                 transform: translateY(-50%);
@@ -147,7 +150,8 @@
               &:hover {
                 &::before {
                   content: "\f054";
-                  font-family: var(--fontawesome-pro);
+                  font-family: var(--fontawesome-free);
+                  font-weight: 900;
                   transition: var(--transition);
                 }
               }

@@ -12,28 +12,28 @@ export default function Breadcrumb({ detailContent }: { detailContent: DetailRec
                     <h3 className={"job__title  text-center h3 mb-0"}>{detailContent.title}</h3>
                     <div className={"d-flex gap-4 justify-content-center justify-content-md-start flex-wrap mb-3 mt-2"}>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  {detailContent.location}
                                     
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light rt-briefcase"}>
+                        <i className={"rt-briefcase"}>
 
                         </i>
  {detailContent.employmentType}
                                     
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-clock"}>
+                        <i className={"fa-solid fa-clock"}>
 
                         </i>
  1 Years Ago
                                     
                       </div>
                       <div className={"d-flex gap-2 fw-medium align-items-center"}>
-                        <i className={"fa-light rt-price-tag"}>
+                        <i className={"rt-price-tag"}>
 
                         </i>
  {detailContent.salary}

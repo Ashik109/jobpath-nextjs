@@ -24,14 +24,14 @@ From entry-level positions to executive roles browse through.
               </div>
               <div className={"d-flex justify-content-center gap-3 mt-4 flex-wrap"}>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-location-dot"}>
+                  <i className={"fa-solid fa-location-dot"}>
 
                   </i>
  Newyork, USA
                                 
                 </div>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-briefcase"}>
+                  <i className={"fa-solid fa-briefcase"}>
 
                   </i>
  Full Time
@@ -49,7 +49,7 @@ From entry-level positions to executive roles browse through.
 UI Design, Website Design, App Design
               </p>
               <div className={"d-flex justify-content-center align-items-center gap-2 mt-3"}>
-                <i className={"fa-sharp fa-light fa-tag fa-rotate-by"} style={{"--fa-rotate-angle":"45deg"}}>
+                <i className={"fa-solid fa-tag fa-rotate-by"} style={{"--fa-rotate-angle":"45deg"}}>
 
                 </i>
 
@@ -70,14 +70,14 @@ Monthly
               </div>
               <div className={"d-flex justify-content-center gap-3 mt-4 flex-wrap"}>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-location-dot"}>
+                  <i className={"fa-solid fa-location-dot"}>
 
                   </i>
  Newyork, USA
                                 
                 </div>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-briefcase"}>
+                  <i className={"fa-solid fa-briefcase"}>
 
                   </i>
  Full Time
@@ -95,7 +95,7 @@ Monthly
 UI Design, Website Design, App Design
               </p>
               <div className={"d-flex justify-content-center align-items-center gap-2 mt-3"}>
-                <i className={"fa-sharp fa-light fa-tag fa-rotate-by"} style={{"--fa-rotate-angle":"45deg"}}>
+                <i className={"fa-solid fa-tag fa-rotate-by"} style={{"--fa-rotate-angle":"45deg"}}>
 
                 </i>
 
@@ -116,14 +116,14 @@ Monthly
               </div>
               <div className={"d-flex justify-content-center gap-3 mt-4 flex-wrap"}>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-location-dot"}>
+                  <i className={"fa-solid fa-location-dot"}>
 
                   </i>
  Newyork, USA
                                 
                 </div>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-briefcase"}>
+                  <i className={"fa-solid fa-briefcase"}>
 
                   </i>
  Full Time
@@ -141,7 +141,7 @@ Monthly
 UI Design, Website Design, App Design
               </p>
               <div className={"d-flex justify-content-center align-items-center gap-2 mt-3"}>
-                <i className={"fa-sharp fa-light fa-tag fa-rotate-by"} style={{"--fa-rotate-angle":"45deg"}}>
+                <i className={"fa-solid fa-tag fa-rotate-by"} style={{"--fa-rotate-angle":"45deg"}}>
 
                 </i>
 
@@ -162,14 +162,14 @@ Monthly
               </div>
               <div className={"d-flex justify-content-center gap-3 mt-4 flex-wrap"}>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-location-dot"}>
+                  <i className={"fa-solid fa-location-dot"}>
 
                   </i>
  Newyork, USA
                                 
                 </div>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-briefcase"}>
+                  <i className={"fa-solid fa-briefcase"}>
 
                   </i>
  Full Time
@@ -187,7 +187,7 @@ Monthly
 UI Design, Website Design, App Design
               </p>
               <div className={"d-flex justify-content-center align-items-center gap-2 mt-3"}>
-                <i className={"fa-sharp fa-light fa-tag fa-rotate-by"} style={{"--fa-rotate-angle":"45deg"}}>
+                <i className={"fa-solid fa-tag fa-rotate-by"} style={{"--fa-rotate-angle":"45deg"}}>
 
                 </i>
 
@@ -208,14 +208,14 @@ Monthly
               </div>
               <div className={"d-flex justify-content-center gap-3 mt-4 flex-wrap"}>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-location-dot"}>
+                  <i className={"fa-solid fa-location-dot"}>
 
                   </i>
  Newyork, USA
                                 
                 </div>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-briefcase"}>
+                  <i className={"fa-solid fa-briefcase"}>
 
                   </i>
  Full Time
@@ -233,7 +233,7 @@ Monthly
 UI Design, Website Design, App Design
               </p>
               <div className={"d-flex justify-content-center align-items-center gap-2 mt-3"}>
-                <i className={"fa-sharp fa-light fa-tag fa-rotate-by"} style={{"--fa-rotate-angle":"45deg"}}>
+                <i className={"fa-solid fa-tag fa-rotate-by"} style={{"--fa-rotate-angle":"45deg"}}>
 
                 </i>
 
@@ -254,14 +254,14 @@ Monthly
               </div>
               <div className={"d-flex justify-content-center gap-3 mt-4 flex-wrap"}>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-location-dot"}>
+                  <i className={"fa-solid fa-location-dot"}>
 
                   </i>
  Newyork, USA
                                 
                 </div>
                 <div className={"d-flex gap-2 align-items-center"}>
-                  <i className={"fa-light fa-briefcase"}>
+                  <i className={"fa-solid fa-briefcase"}>
 
                   </i>
  Full Time
@@ -279,7 +279,7 @@ Monthly
 UI Design, Website Design, App Design
               </p>
               <div className={"d-flex justify-content-center align-items-center gap-2 mt-3"}>
-                <i className={"fa-sharp fa-light fa-tag fa-rotate-by"} style={{"--fa-rotate-angle":"45deg"}}>
+                <i className={"fa-solid fa-tag fa-rotate-by"} style={{"--fa-rotate-angle":"45deg"}}>
 
                 </i>
 

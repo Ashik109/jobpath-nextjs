@@ -68,7 +68,7 @@ Internship
                       </div>
                     </div>
                     <button type={"submit"} className={"rts__btn he-2 fill__btn job__search rounded-5 gap-2"} aria-label={"Search"}>
-                      <i className={"fa-light fa-magnifying-glass"}>
+                      <i className={"fa-solid fa-magnifying-glass"}>
 
                       </i>
  Search
@@ -93,7 +93,7 @@ Applicants
                     <div className={"single__list"}>
                       <img src={"/assets/img/author/4.svg"} alt={""} />
                       <div className={"icon-plus"}>
-                        <i className={"fa-sharp fa-regular fa-plus"}>
+                        <i className={"fa-solid fa-plus"}>
 
                         </i>
                       </div>

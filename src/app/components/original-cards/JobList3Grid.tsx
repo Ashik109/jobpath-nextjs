@@ -16,19 +16,19 @@ export default function JobList3Grid({ record }: { record: DetailRecord }) {
           </div>
           <div className={"d-flex gap-3 flex-wrap gap-lg-4 fw-medium"}>
             <div className={"d-flex gap-2 align-items-center"}>
-              <i className={"fa-light fa-location-dot"}>
+              <i className={"fa-solid fa-location-dot"}>
 
               </i>
 {record.location}
             </div>
             <div className={"d-flex gap-2 align-items-center"}>
-              <i className={"fa-light rt-briefcase"}>
+              <i className={"rt-briefcase"}>
 
               </i>
 {record.employmentType}
             </div>
             <div className={"d-flex gap-2 align-items-center"}>
-              <i className={"fa-light fa-clock"}>
+              <i className={"fa-solid fa-clock"}>
 
               </i>
  3 Days Ago
@@ -45,7 +45,7 @@ export default function JobList3Grid({ record }: { record: DetailRecord }) {
         </div>
         <div className={"d-flex gap-3 flex-wrap"}>
           <div className={"job__sallery d-flex gap-2 align-items-center"}>
-            <i className={"fa-sharp rt-price-tag"}>
+            <i className={"rt-price-tag"}>
 
             </i>
  $500 

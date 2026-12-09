@@ -21,7 +21,7 @@ Name
                   </label>
                   <div className={"position-relative"}>
                     <input type={"text"} id={"name"} placeholder={"Your Name"} required={true} />
-                    <i className={"fa-light fa-user"}>
+                    <i className={"fa-solid fa-user"}>
 
                     </i>
                   </div>
@@ -44,7 +44,7 @@ Your Comment
                   <textarea name={"message"} id={"message"} placeholder={"Message"}>
 
                   </textarea>
-                  <i className={"fa-thin fa-comment-lines"}>
+                  <i className={"fa-solid fa-comment-dots"}>
 
                   </i>
                 </div>

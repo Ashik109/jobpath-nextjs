@@ -13,7 +13,8 @@ select{
 
   &.open::before {
       content: "\f077";
-      font-family: var(--fontawesome-pro);
+      font-family: var(--fontawesome-free);
+      font-weight: 900;
       transition: var(--transition);
   }
 
@@ -32,7 +33,8 @@ select{
   &::before {
       position: absolute;
       content: "\f078";
-      font-family: var(--fontawesome-pro);
+      font-family: var(--fontawesome-free);
+      font-weight: 900;
       top: 50%;
       right: 20px;
       transform: translateY(-50%);

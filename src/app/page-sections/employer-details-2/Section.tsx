@@ -32,7 +32,7 @@ Founded in
                   <li className={"d-flex flex-column gap-3 gap-sm-0 align-items-center justify-content-between"}>
                     <div className={"d-flex gap-3"}>
                       <span className={"icon"}>
-                        <i className={"fa-light fa-user"}>
+                        <i className={"fa-solid fa-user"}>
 
                         </i>
                       </span>
@@ -66,7 +66,7 @@ $2000-$3000
                   <li className={"d-flex flex-column gap-3 gap-sm-0 align-items-center justify-content-between"}>
                     <div className={"d-flex gap-3"}>
                       <span className={"icon"}>
-                        <i className={"fa-sharp fa-thin fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
                       </span>
@@ -145,7 +145,7 @@ Job apply Process video
               <div className={"video__section__content"}>
                 <img src={"/assets/img/pages/video-bg-2.webp"} alt={""} />
                 <a href={"https://www.youtube.com/watch?v=C9U1U15GSlM"} className={"video__play__btn"} title={"Play Video"} data-lightbox={""}>
-                  <i className={"fa-sharp fa-solid fa-play"}>
+                  <i className={"fa-solid fa-play"}>
 
                   </i>
                 </a>
@@ -166,19 +166,19 @@ Employer Review
 Jhon Doe
                           </span>
                           <div className={"rating d-flex gap-1"}>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-regular fa-star"}>
+                            <i className={"fa-regular fa-star"}>
 
                             </i>
                           </div>
@@ -202,19 +202,19 @@ I still have a lot of studying to do using this course and the other practice ex
 Jhon Doe
                           </span>
                           <div className={"rating d-flex gap-1"}>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-regular fa-star"}>
+                            <i className={"fa-regular fa-star"}>
 
                             </i>
                           </div>
@@ -238,19 +238,19 @@ I still have a lot of studying to do using this course and the other practice ex
 Al Amin Bali
                           </span>
                           <div className={"rating d-flex gap-1"}>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-regular fa-star"}>
+                            <i className={"fa-regular fa-star"}>
 
                             </i>
                           </div>
@@ -274,19 +274,19 @@ I still have a lot of studying to do using this course and the other practice ex
 Jhon Doe
                           </span>
                           <div className={"rating d-flex gap-1"}>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-solid fa-star"}>
+                            <i className={"fa-solid fa-star"}>
 
                             </i>
-                            <i className={"fa-sharp fa-regular fa-star"}>
+                            <i className={"fa-regular fa-star"}>
 
                             </i>
                           </div>
@@ -338,14 +338,14 @@ Senior UI Designer, Apple
                     </div>
                     <div className={"d-flex gap-3 justify-content-center justify-content-md-start flex-wrap"}>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
                                         
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light rt-briefcase"}>
+                        <i className={"rt-briefcase"}>
 
                         </i>
  Full Time
@@ -366,14 +366,14 @@ Data Analysis, Amazon
                     </div>
                     <div className={"d-flex gap-3 justify-content-center justify-content-md-start flex-wrap"}>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
                                         
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light rt-briefcase"}>
+                        <i className={"rt-briefcase"}>
 
                         </i>
  Full Time
@@ -394,14 +394,14 @@ Online Trainer, Udemy
                     </div>
                     <div className={"d-flex gap-3 justify-content-center justify-content-md-start flex-wrap"}>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light fa-location-dot"}>
+                        <i className={"fa-solid fa-location-dot"}>
 
                         </i>
  Newyork, USA
                                         
                       </div>
                       <div className={"d-flex gap-2 align-items-center"}>
-                        <i className={"fa-light rt-briefcase"}>
+                        <i className={"rt-briefcase"}>
 
                         </i>
  Full Time
@@ -446,7 +446,7 @@ Your Message
                   <textarea name={"message"} id={"message"} placeholder={"Message"}>
 
                   </textarea>
-                  <i className={"fa-thin fa-comment-lines"}>
+                  <i className={"fa-solid fa-comment-dots"}>
 
                   </i>
                 </div>

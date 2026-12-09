@@ -10,7 +10,7 @@ export default function Section({ detailContent }: { detailContent: DetailRecord
             <div className={"video__section__content"}>
               <img src={"/assets/img/pages/video-bg.webp"} alt={""} />
               <a href={"https://www.youtube.com/watch?v=C9U1U15GSlM"} className={"video__play__btn"} title={"Play Video"} data-lightbox={""}>
-                <i className={"fa-sharp fa-solid fa-play"}>
+                <i className={"fa-solid fa-play"}>
 
                 </i>
               </a>

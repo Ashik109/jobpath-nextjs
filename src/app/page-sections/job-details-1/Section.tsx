@@ -118,7 +118,7 @@ Job apply Process video
               <div className={"video__section__content"}>
                 <img src={"/assets/img/pages/video-bg.webp"} alt={""} />
                 <a href={"https://www.youtube.com/watch?v=C9U1U15GSlM"} className={"video__play__btn"} title={"Play Video"} data-lightbox={""}>
-                  <i className={"fa-sharp fa-solid fa-play"}>
+                  <i className={"fa-solid fa-play"}>
 
                   </i>
                 </a>
@@ -153,7 +153,7 @@ Job Overview
                   </li>
                   <li className={"d-flex flex-wrap gap-3 gap-sm-0 align-items-center justify-content-between"}>
                     <span className={"left-text"}>
-                      <i className={"fa-light fa-user"}>
+                      <i className={"fa-solid fa-user"}>
 
                       </i>
  Vacancy
@@ -204,7 +204,7 @@ Job Overview
                   </li>
                   <li className={"d-flex flex-wrap gap-3 gap-sm-0 align-items-center justify-content-between"}>
                     <span className={"left-text"}>
-                      <i className={"fa-sharp fa-thin fa-location-dot"}>
+                      <i className={"fa-solid fa-location-dot"}>
 
                       </i>
  Location
@@ -213,7 +213,7 @@ Job Overview
                   </li>
                   <li className={"d-flex flex-wrap gap-3 gap-sm-0 align-items-center justify-content-between"}>
                     <span className={"left-text"}>
-                      <i className={"fa-light fa-user"}>
+                      <i className={"fa-solid fa-user"}>
 
                       </i>
  Gender
@@ -269,7 +269,7 @@ Your Message
                   <textarea name={"message"} id={"message"} placeholder={"Message"}>
 
                   </textarea>
-                  <i className={"fa-thin fa-comment-lines"}>
+                  <i className={"fa-solid fa-comment-dots"}>
 
                   </i>
                 </div>

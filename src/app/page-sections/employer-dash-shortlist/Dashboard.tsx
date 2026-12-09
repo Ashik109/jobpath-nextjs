@@ -212,7 +212,7 @@ export default function Dashboard() {
         <div className={"dash__content "}><SavedRecords group="shortlist" />
           <div className={"sidebar__menu d-md-block d-lg-none"}>
             <div className={"sidebar__action"}>
-              <i className={"fa-sharp fa-regular fa-bars"}>
+              <i className={"fa-solid fa-bars"}>
 
               </i>
  Sidebar
@@ -239,13 +239,13 @@ UX Designer
                 </div>
                 <div className={"author__info__list"}>
                   <span>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                   </span>
                   <span>
-                    <i className={"fa-light fa-clock"}>
+                    <i className={"fa-solid fa-clock"}>
 
                     </i>
  1 Year Ago
@@ -342,13 +342,13 @@ UX Designer
                 </div>
                 <div className={"author__info__list"}>
                   <span>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                   </span>
                   <span>
-                    <i className={"fa-light fa-clock"}>
+                    <i className={"fa-solid fa-clock"}>
 
                     </i>
  1 Year Ago
@@ -445,13 +445,13 @@ UI/UX Designer
                 </div>
                 <div className={"author__info__list"}>
                   <span>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                   </span>
                   <span>
-                    <i className={"fa-light fa-clock"}>
+                    <i className={"fa-solid fa-clock"}>
 
                     </i>
  1 Year Ago
@@ -548,13 +548,13 @@ Web Developer
                 </div>
                 <div className={"author__info__list"}>
                   <span>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                   </span>
                   <span>
-                    <i className={"fa-light fa-clock"}>
+                    <i className={"fa-solid fa-clock"}>
 
                     </i>
  1 Year Ago
@@ -651,13 +651,13 @@ Graphic Designer
                 </div>
                 <div className={"author__info__list"}>
                   <span>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                   </span>
                   <span>
-                    <i className={"fa-light fa-clock"}>
+                    <i className={"fa-solid fa-clock"}>
 
                     </i>
  1 Year Ago
@@ -754,13 +754,13 @@ Product Manager
                 </div>
                 <div className={"author__info__list"}>
                   <span>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                   </span>
                   <span>
-                    <i className={"fa-light fa-clock"}>
+                    <i className={"fa-solid fa-clock"}>
 
                     </i>
  1 Year Ago
@@ -857,13 +857,13 @@ UI Designer
                 </div>
                 <div className={"author__info__list"}>
                   <span>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                   </span>
                   <span>
-                    <i className={"fa-light fa-clock"}>
+                    <i className={"fa-solid fa-clock"}>
 
                     </i>
  1 Year Ago
@@ -960,13 +960,13 @@ UX Designer
                 </div>
                 <div className={"author__info__list"}>
                   <span>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                   </span>
                   <span>
-                    <i className={"fa-light fa-clock"}>
+                    <i className={"fa-solid fa-clock"}>
 
                     </i>
  1 Year Ago

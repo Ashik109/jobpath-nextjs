@@ -26,7 +26,7 @@ Looking for your next career opportunity. Look no further
           <div className={"rts__links d-flex max-content align-items-end"}>
             <Link href={"/candidate-2"} className={"d-flex gap-3 align-items-center text-white"} prefetch={false}>
 All Candidates 
-              <i className={"fa-light fa-arrow-right"}>
+              <i className={"fa-solid fa-arrow-right"}>
 
               </i>
             </Link>
@@ -49,14 +49,14 @@ Software Engineer
               <div className={"meta"}>
                 <div className={"d-flex gap-3 gap-lg-2 gap-xl-3 flex-wrap"}>
                   <div className={"d-flex gap-2 align-items-center"}>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                                     
                   </div>
                   <div className={"d-flex gap-2 align-items-center"}>
-                    <i className={"fa-light fa-briefcase"}>
+                    <i className={"fa-solid fa-briefcase"}>
 
                     </i>
  Full Time
@@ -98,14 +98,14 @@ Software Engineer
               <div className={"meta"}>
                 <div className={"d-flex gap-3 gap-lg-2 gap-xl-3 flex-wrap"}>
                   <div className={"d-flex gap-2 align-items-center"}>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                                     
                   </div>
                   <div className={"d-flex gap-2 align-items-center"}>
-                    <i className={"fa-light fa-briefcase"}>
+                    <i className={"fa-solid fa-briefcase"}>
 
                     </i>
  Full Time
@@ -147,14 +147,14 @@ UI Designer
               <div className={"meta"}>
                 <div className={"d-flex gap-3 gap-lg-2 gap-xl-3 flex-wrap"}>
                   <div className={"d-flex gap-2 align-items-center"}>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                                     
                   </div>
                   <div className={"d-flex gap-2 align-items-center"}>
-                    <i className={"fa-light fa-briefcase"}>
+                    <i className={"fa-solid fa-briefcase"}>
 
                     </i>
  Full Time
@@ -196,14 +196,14 @@ Web Designer
               <div className={"meta"}>
                 <div className={"d-flex gap-3 gap-lg-2 gap-xl-3 flex-wrap"}>
                   <div className={"d-flex gap-2 align-items-center"}>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
                                     
                   </div>
                   <div className={"d-flex gap-2 align-items-center"}>
-                    <i className={"fa-light fa-briefcase"}>
+                    <i className={"fa-solid fa-briefcase"}>
 
                     </i>
  Full Time

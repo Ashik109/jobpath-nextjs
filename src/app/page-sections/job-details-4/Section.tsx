@@ -36,7 +36,7 @@ Job Overview
                     <li className={"d-flex flex-column gap-3 gap-sm-0 align-items-center justify-content-between"}>
                       <div className={"d-flex gap-3"}>
                         <span className={"icon"}>
-                          <i className={"fa-light fa-user"}>
+                          <i className={"fa-solid fa-user"}>
 
                           </i>
                         </span>
@@ -121,7 +121,7 @@ Bachelor Degree
                     <li className={"d-flex flex-column gap-3 gap-sm-0 align-items-center justify-content-between"}>
                       <div className={"d-flex gap-3"}>
                         <span className={"icon"}>
-                          <i className={"fa-sharp fa-thin fa-location-dot"}>
+                          <i className={"fa-solid fa-location-dot"}>
 
                           </i>
                         </span>
@@ -138,7 +138,7 @@ New York, USA
                     <li className={"d-flex flex-column gap-3 gap-sm-0 align-items-center justify-content-between"}>
                       <div className={"d-flex gap-3"}>
                         <span className={"icon"}>
-                          <i className={"fa-light fa-user"}>
+                          <i className={"fa-solid fa-user"}>
 
                           </i>
                         </span>

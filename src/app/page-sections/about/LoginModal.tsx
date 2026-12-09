@@ -9,7 +9,7 @@ export default function LoginModal() {
 Login To Jobpath
               </h6>
               <button type={"button"} data-bs-dismiss={"modal"} aria-label={"Close"}>
-                <i className={"fa-regular fa-xmark text-primary"}>
+                <i className={"fa-solid fa-xmark text-primary"}>
 
                 </i>
               </button>
@@ -21,7 +21,7 @@ Choose your Account Type
             </div>
             <div className={"tab__switch flex-wrap flex-sm-nowrap nav-tab mt-30 mb-30"}>
               <button className={"rts__btn nav-link  active"}>
-                <i className={"fa-light fa-user"}>
+                <i className={"fa-solid fa-user"}>
 
                 </i>
 Candidate
@@ -43,7 +43,7 @@ Your Email
                 </label>
                 <div className={"position-relative"}>
                   <input type={"email"} name={"email"} id={"email"} placeholder={"Enter your email"} required={true} defaultValue={"user@test.com"} />
-                  <i className={"fa-light fa-user icon"}>
+                  <i className={"fa-solid fa-user icon"}>
 
                   </i>
                 </div>
@@ -54,7 +54,7 @@ Password
                 </label>
                 <div className={"position-relative"}>
                   <input type={"password"} name={"password"} id={"password"} placeholder={"Enter your password"} required={true} defaultValue={"1234"} />
-                  <i className={"fa-light fa-lock icon"}>
+                  <i className={"fa-solid fa-lock icon"}>
 
                   </i>
                 </div>

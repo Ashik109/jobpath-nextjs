@@ -19,12 +19,12 @@ Breaking News &amp; Current Events
           </div>
           <div className={"rts__slider__control style-gray style__two__control align-items-end position-relative position-md-absolute right-md-0 bottom-md-0 z-3 d-flex gap-2 max-contnet"}>
             <div className={"rts__slide__next slider__btn"}>
-              <i className={"fa-sharp fa-solid fa-chevron-left"}>
+              <i className={"fa-solid fa-chevron-left"}>
 
               </i>
             </div>
             <div className={"rts__slide__prev slider__btn"}>
-              <i className={"fa-sharp fa-solid fa-chevron-right"}>
+              <i className={"fa-solid fa-chevron-right"}>
 
               </i>
             </div>

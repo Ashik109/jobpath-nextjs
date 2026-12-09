@@ -18,7 +18,7 @@ Looking for your next career opportunity. Look no further
           <div className={"rts__links d-flex max-content align-items-end"}>
             <Link href={"/job-list-3"} className={"d-flex gap-2 align-items-center text-dark fw-medium"} prefetch={false}>
 View All
-              <i className={"fa-light fa-arrow-right"}>
+              <i className={"fa-solid fa-arrow-right"}>
 
               </i>
             </Link>

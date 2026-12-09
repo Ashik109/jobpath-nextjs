@@ -17,12 +17,12 @@ Looking for your next career opportunity. Look no further
           </div>
           <div className={"rts__slider__control style-gray align-items-end position-relative position-md-absolute bottom-md-0 right-md-0 z-3 d-none d-md-flex gap-2 max-contnet"}>
             <div className={"rts__slide__next rounded-0 slider__btn"}>
-              <i className={"fa-sharp fa-solid fa-chevron-left"}>
+              <i className={"fa-solid fa-chevron-left"}>
 
               </i>
             </div>
             <div className={"rts__slide__prev rounded-0 slider__btn"}>
-              <i className={"fa-sharp fa-solid fa-chevron-right"}>
+              <i className={"fa-solid fa-chevron-right"}>
 
               </i>
             </div>
@@ -47,7 +47,7 @@ Development
                 </p>
                 <div className={"d-flex justify-content-center gap-3 mt-3"}>
                   <div className={"d-flex gap-2 align-items-center"}>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
@@ -76,7 +76,7 @@ Freelancing
                 </p>
                 <div className={"d-flex justify-content-center gap-3 mt-3"}>
                   <div className={"d-flex gap-2 align-items-center"}>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
@@ -105,7 +105,7 @@ Ui/UX Design
                 </p>
                 <div className={"d-flex justify-content-center gap-3 mt-3"}>
                   <div className={"d-flex gap-2 align-items-center"}>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA
@@ -134,7 +134,7 @@ It &amp; Networking
                 </p>
                 <div className={"d-flex justify-content-center gap-3 mt-3"}>
                   <div className={"d-flex gap-2 align-items-center"}>
-                    <i className={"fa-light fa-location-dot"}>
+                    <i className={"fa-solid fa-location-dot"}>
 
                     </i>
  Newyork, USA

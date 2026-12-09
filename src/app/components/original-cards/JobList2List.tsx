@@ -16,19 +16,19 @@ export default function JobList2List({ record }: { record: DetailRecord }) {
           </div>
           <div className={"d-flex gap-3 gap-md-4 flex-wrap mb-2"}>
             <div className={"d-flex gap-2 align-items-center"}>
-              <i className={"fa-light fa-location-dot"}>
+              <i className={"fa-solid fa-location-dot"}>
 
               </i>
 {record.location}
             </div>
             <div className={"d-flex gap-2 align-items-center"}>
-              <i className={"fa-light rt-briefcase"}>
+              <i className={"rt-briefcase"}>
 
               </i>
 {record.employmentType}
             </div>
             <div className={"d-flex gap-2 align-items-center"}>
-              <i className={"fa-light fa-clock"}>
+              <i className={"fa-solid fa-clock"}>
 
               </i>
  1 Years Ago

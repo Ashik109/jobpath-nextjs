@@ -40,7 +40,7 @@ From entry-level positions to executive roles browse through.
                 </Link>
                 <Link href={"/blog/7-ways-job-post-has-improved-business-today"} className={"readmore__btn d-flex mt-3 gap-2 align-items-center"} prefetch={false}>
 Read More 
-                  <i className={"fa-light fa-arrow-right"}>
+                  <i className={"fa-solid fa-arrow-right"}>
 
                   </i>
                 </Link>
@@ -70,7 +70,7 @@ Read More
                 </Link>
                 <Link href={"/blog/start-an-online-job-and-work-from-home"} className={"readmore__btn d-flex mt-3 gap-2 align-items-center"} prefetch={false}>
 Read More 
-                  <i className={"fa-light fa-arrow-right"}>
+                  <i className={"fa-solid fa-arrow-right"}>
 
                   </i>
                 </Link>
@@ -100,7 +100,7 @@ Read More
                 </Link>
                 <Link href={"/blog/insider-strategies-for-success-on-job-websites"} className={"readmore__btn d-flex mt-3 gap-2 align-items-center"} prefetch={false}>
 Read More 
-                  <i className={"fa-light fa-arrow-right"}>
+                  <i className={"fa-solid fa-arrow-right"}>
 
                   </i>
                 </Link>

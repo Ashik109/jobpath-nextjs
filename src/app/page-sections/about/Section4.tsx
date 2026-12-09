@@ -16,12 +16,12 @@ Our job board offers a wide range
           </div>
           <div className={"rts__slider__control style-gray align-items-end position-relative z-3 d-none d-md-flex gap-2 max-contnet"}>
             <div className={"rts__slide__next rounded-2 slider__btn"}>
-              <i className={"fa-sharp fa-solid fa-chevron-left"}>
+              <i className={"fa-solid fa-chevron-left"}>
 
               </i>
             </div>
             <div className={"rts__slide__prev rounded-2 slider__btn"}>
-              <i className={"fa-sharp fa-solid fa-chevron-right"}>
+              <i className={"fa-solid fa-chevron-right"}>
 
               </i>
             </div>

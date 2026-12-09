@@ -16,7 +16,7 @@ Whether you're an experienced professional or a fresh graduate eager to dive int
               <div className={"mt-40 rts__listing style__six"} data-aos="fade-up">
                 <div className={"single__listing d-flex align-items-center gap-4"}>
                   <span className={"icon"}>
-                    <i className={"fa-regular fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
                   </span>
@@ -26,7 +26,7 @@ Quality Job
                 </div>
                 <div className={"single__listing d-flex align-items-center gap-4"}>
                   <span className={"icon"}>
-                    <i className={"fa-regular fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
                   </span>
@@ -36,7 +36,7 @@ Reach 100s contacts
                 </div>
                 <div className={"single__listing d-flex align-items-center gap-4"}>
                   <span className={"icon"}>
-                    <i className={"fa-regular fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
                   </span>
@@ -46,7 +46,7 @@ No Extra Charge
                 </div>
                 <div className={"single__listing d-flex align-items-center gap-4"}>
                   <span className={"icon"}>
-                    <i className={"fa-regular fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
                   </span>
@@ -57,7 +57,7 @@ Internation job
               </div>
               <Link href={"/contact-2"} className={"rts__btn common__btn he-3 fill__btn mt-50"} prefetch={false}>
 Read More 
-                <i className={"fa-regular fa-arrow-right"}>
+                <i className={"fa-solid fa-arrow-right"}>
 
                 </i>
               </Link>
@@ -91,7 +91,7 @@ Applicants
                     <div className={"single__list"}>
                       <img src={"/assets/img/author/4.svg"} alt={""} />
                       <div className={"icon-plus"}>
-                        <i className={"fa-sharp fa-solid fa-plus"}>
+                        <i className={"fa-solid fa-plus"}>
 
                         </i>
                       </div>

@@ -44,37 +44,37 @@ Month
                 </div>
                 <ul className={"plan__feature"}>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Unlimited access to 100+ Job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  10+ Featured job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Job duration for 30 days
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Get 10+ job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Try for free, forever!
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Individual Job
@@ -98,37 +98,37 @@ Month
                 </div>
                 <ul className={"plan__feature"}>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Unlimited access to 100+ Job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  10+ Featured job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Job duration for 30 days
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Get 10+ job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Try for free, forever!
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Individual Job
@@ -152,37 +152,37 @@ Month
                 </div>
                 <ul className={"plan__feature"}>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Unlimited access to 100+ Job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  10+ Featured job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Job duration for 30 days
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Get 10+ job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Try for free, forever!
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Individual Job
@@ -210,37 +210,37 @@ Yearly
                 </div>
                 <ul className={"plan__feature"}>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Unlimited access to 100+ Job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  10+ Featured job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Job duration for 30 days
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Get 10+ job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Try for free, forever!
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Individual Job
@@ -264,37 +264,37 @@ Yearly
                 </div>
                 <ul className={"plan__feature"}>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Unlimited access to 100+ Job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  10+ Featured job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Job duration for 30 days
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Get 10+ job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Try for free, forever!
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Individual Job
@@ -318,37 +318,37 @@ Yearly
                 </div>
                 <ul className={"plan__feature"}>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Unlimited access to 100+ Job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  10+ Featured job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Job duration for 30 days
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Get 10+ job
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Try for free, forever!
                   </li>
                   <li>
-                    <i className={"fa-sharp fa-solid fa-check"}>
+                    <i className={"fa-solid fa-check"}>
 
                     </i>
  Individual Job
