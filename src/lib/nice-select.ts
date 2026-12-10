@@ -1,141 +1,242 @@
-let library: Promise<JQueryStatic> | undefined;
+﻿type Entry = {
+  dropdown: HTMLDivElement;
+  signature: string;
+  style: string | null;
+  tabindex: string | null;
+  hidden: string | null;
+};
 
-async function loadNiceSelect() {
-  if (!library) library = import("jquery").then(async ({ default: $ }) => {
-    window.jQuery = $;
-    await import("jquery-nice-select");
-    return $;
-  });
-  return library;
-}
-
-type Entry = { signature: string; dropdown: HTMLElement; style: string | null; tabindex: string | null; hidden: string | null };
 let nextId = 0;
 
-function signature(select: HTMLSelectElement) {
-  return JSON.stringify([select.selectedIndex, select.disabled, select.className, Array.from(select.options).map(option => [option.value, option.text, option.selected, option.disabled])]);
+function isDisabled(option: HTMLOptionElement) {
+  return option.disabled || option.parentElement?.matches("optgroup:disabled") === true;
 }
 
-export async function mountNiceSelects(signal: AbortSignal) {
-  const $ = await loadNiceSelect();
-  if (signal.aborted) return () => {};
-  const entries = new Map<HTMLSelectElement, Entry>();
-  let frame = 0;
-  let disposed = false;
+function signature(select: HTMLSelectElement) {
+  return JSON.stringify([
+    select.selectedIndex, select.disabled, select.required, select.className,
+    select.name, select.getAttribute("aria-label"), select.labels?.[0]?.textContent,
+    Array.from(select.options, option => [option.text, option.dataset.display, isDisabled(option)]),
+  ]);
+}
 
-  function decorate(select: HTMLSelectElement, dropdown: HTMLElement) {
-    const label = select.getAttribute("aria-label") || select.labels?.[0]?.textContent?.trim() || select.name || "Select an option";
-    dropdown.setAttribute("role", "combobox");
-    dropdown.setAttribute("aria-label", label);
-    dropdown.setAttribute("aria-haspopup", "listbox");
-    dropdown.setAttribute("aria-expanded", String(dropdown.classList.contains("open")));
+export function mountNiceSelects() {
+  const entries = new Map<HTMLSelectElement, Entry>();
+  const listeners = new AbortController();
+  const { signal } = listeners;
+  let frame = 0;
+  let active: Entry | undefined;
+
+  function close() {
+    if (!active) return;
+    active.dropdown.classList.remove("open");
+    active.dropdown.setAttribute("aria-expanded", "false");
+    active.dropdown.removeAttribute("aria-activedescendant");
+    active.dropdown.querySelector(".focus")?.classList.remove("focus");
+    active = undefined;
+  }
+
+  function highlight(entry: Entry, option?: HTMLElement) {
+    entry.dropdown.querySelector(".focus")?.classList.remove("focus");
+    if (!option) {
+      entry.dropdown.removeAttribute("aria-activedescendant");
+      return;
+    }
+    option.classList.add("focus");
+    entry.dropdown.setAttribute("aria-activedescendant", option.id);
+    const list = option.parentElement!;
+    const top = option.offsetTop;
+    if (top < list.scrollTop) list.scrollTop = top;
+    if (top + option.offsetHeight > list.scrollTop + list.clientHeight) {
+      list.scrollTop = top + option.offsetHeight - list.clientHeight;
+    }
+  }
+
+  function open(entry: Entry) {
+    close();
+    active = entry;
+    entry.dropdown.classList.add("open");
+    entry.dropdown.setAttribute("aria-expanded", "true");
+    highlight(entry, entry.dropdown.querySelector<HTMLElement>(".selected:not(.disabled)") ??
+      entry.dropdown.querySelector<HTMLElement>(".option:not(.disabled)") ?? undefined);
+  }
+
+  function schedule() {
+    if (!signal.aborted && !frame) frame = requestAnimationFrame(synchronize);
+  }
+
+  function choose(select: HTMLSelectElement, option: HTMLElement) {
+    if (select.disabled || option.classList.contains("disabled")) return;
+    select.selectedIndex = Number(option.dataset.index);
+    close();
+    select.dispatchEvent(new Event("change", { bubbles: true }));
+    schedule();
+  }
+
+  function render(select: HTMLSelectElement, entry: Entry) {
+    const { dropdown } = entry;
+    const current = dropdown.querySelector(".current")!;
+    const list = dropdown.querySelector("ul")!;
+    const selected = select.selectedOptions[0];
+    dropdown.className = `nice-select ${select.className}`.trim();
+    dropdown.classList.toggle("disabled", select.disabled);
+    dropdown.tabIndex = select.disabled ? -1 : 0;
+    dropdown.setAttribute("aria-label", select.getAttribute("aria-label") || select.labels?.[0]?.textContent?.trim() || select.name || "Select an option");
     dropdown.setAttribute("aria-disabled", String(select.disabled));
     dropdown.setAttribute("aria-required", String(select.required));
     if (select.validity.valid) dropdown.removeAttribute("aria-invalid");
-    dropdown.querySelector<HTMLElement>(".list")?.setAttribute("role", "listbox");
-    const list = dropdown.querySelector<HTMLElement>(".list");
-    if (list) {
-      list.id ||= `jobpath-select-${++nextId}`;
-      dropdown.setAttribute("aria-controls", list.id);
-    }
-    dropdown.querySelectorAll<HTMLElement>(".option").forEach((option, index) => {
-      option.setAttribute("role", "option");
-      option.setAttribute("aria-selected", String(select.options[index]?.selected || false));
-      option.setAttribute("aria-disabled", String(select.options[index]?.disabled || false));
+    current.textContent = selected?.dataset.display || selected?.text || "";
+    list.replaceChildren(...Array.from(select.options, (option, index) => {
+      const item = document.createElement("li");
+      item.id = `${list.id}-${index}`;
+      item.dataset.index = String(index);
+      item.className = "option";
+      item.classList.toggle("disabled", isDisabled(option));
+      item.classList.toggle("selected", option.selected);
+      item.setAttribute("role", "option");
+      item.setAttribute("aria-selected", String(option.selected));
+      item.setAttribute("aria-disabled", String(isDisabled(option)));
+      item.textContent = option.text;
+      return item;
+    }));
+    if (active === entry) open(entry);
+  }
+
+  function enhance(select: HTMLSelectElement) {
+    const dropdown = document.createElement("div");
+    const current = document.createElement("span");
+    const list = document.createElement("ul");
+    current.className = "current";
+    list.className = "list";
+    list.id = `jobpath-select-${++nextId}`;
+    list.setAttribute("role", "listbox");
+    dropdown.setAttribute("role", "combobox");
+    dropdown.setAttribute("aria-haspopup", "listbox");
+    dropdown.setAttribute("aria-expanded", "false");
+    dropdown.setAttribute("aria-controls", list.id);
+    dropdown.append(current, list);
+    const entry = {
+      dropdown, signature: "",
+      style: select.getAttribute("style"),
+      tabindex: select.getAttribute("tabindex"),
+      hidden: select.getAttribute("aria-hidden"),
+    };
+    select.style.display = "none";
+    select.tabIndex = -1;
+    select.setAttribute("aria-hidden", "true");
+    select.after(dropdown);
+    dropdown.addEventListener("click", event => {
+      // Prevent an enclosing label from forwarding this click to the native select.
+      event.preventDefault();
+      if (select.disabled) return;
+      dropdown.focus();
+      const option = (event.target as Element).closest<HTMLElement>(".option");
+      if (option && active === entry) choose(select, option);
+      else if (active === entry) close();
+      else open(entry);
     });
+    dropdown.addEventListener("keydown", event => {
+      if (select.disabled) return;
+      switch (event.key) {
+        case "ArrowDown":
+        case "ArrowUp":
+        case "Home":
+        case "End": {
+          event.preventDefault();
+          if (active !== entry) {
+            open(entry);
+            if (event.key === "ArrowDown" || event.key === "ArrowUp") return;
+          }
+          const options = Array.from(list.querySelectorAll<HTMLElement>(".option:not(.disabled)"));
+          const focused = options.findIndex(option => option.classList.contains("focus"));
+          const index = event.key === "Home" ? 0 : event.key === "End" ? options.length - 1 :
+            Math.max(0, Math.min(options.length - 1, focused + (event.key === "ArrowDown" ? 1 : -1)));
+          highlight(entry, options[index]);
+          break;
+        }
+        case "Enter":
+        case " ": {
+          event.preventDefault();
+          if (active !== entry) open(entry);
+          else {
+            const option = list.querySelector<HTMLElement>(".focus");
+            if (option) choose(select, option);
+          }
+          break;
+        }
+        case "Escape":
+          if (active === entry) {
+            event.preventDefault();
+            event.stopPropagation();
+            close();
+          }
+          break;
+        case "Tab":
+          close();
+          break;
+      }
+    });
+    entries.set(select, entry);
+    return entry;
   }
 
   function remove(select: HTMLSelectElement, entry: Entry) {
-    $(select).off(".jobpathNiceSelect").niceSelect("destroy");
+    if (active === entry) close();
     entry.dropdown.remove();
     for (const [name, value] of [["style", entry.style], ["tabindex", entry.tabindex], ["aria-hidden", entry.hidden]] as const) {
-      if (value === null) select.removeAttribute(name); else select.setAttribute(name, value);
+      if (value === null) select.removeAttribute(name);
+      else select.setAttribute(name, value);
     }
     entries.delete(select);
   }
 
   function synchronize() {
     frame = 0;
-    if (disposed) return;
-    entries.forEach((entry, select) => { if (!select.isConnected) remove(select, entry); });
-    const added: HTMLSelectElement[] = [];
-    document.querySelectorAll<HTMLSelectElement>("select").forEach(select => {
-      const entry = entries.get(select);
-      if (!entry) {
-        const previous = { style: select.getAttribute("style"), tabindex: select.getAttribute("tabindex"), hidden: select.getAttribute("aria-hidden") };
-        $(select).niceSelect();
-        const dropdown = select.nextElementSibling as HTMLElement;
-        entries.set(select, { ...previous, dropdown, signature: signature(select) });
-        select.setAttribute("tabindex", "-1");
-        select.setAttribute("aria-hidden", "true");
-        $(select).on("change.jobpathNiceSelect", event => {
-          // jQuery change events must also reach React's delegated onChange handlers.
-          if (!event.originalEvent) select.dispatchEvent(new Event("change", { bubbles: true }));
-          schedule();
-        });
-        added.push(select);
-      } else if (entry.signature !== signature(select)) {
-        $(select).niceSelect("update");
-        entry.dropdown = select.nextElementSibling as HTMLElement;
-        entry.signature = signature(select);
-      }
-      const current = entries.get(select)!;
-      decorate(select, current.dropdown);
-    });
-    if (added.length) {
-      // Preserve option indices, including template options that share the same value.
-      $(document).off("click.nice_select", ".nice-select .option:not(.disabled)");
+    for (const [select, entry] of entries) {
+      if (!select.isConnected || select.nextElementSibling !== entry.dropdown) remove(select, entry);
     }
+    document.querySelectorAll<HTMLSelectElement>("select:not([multiple])").forEach(select => {
+      if (select.size > 1) return;
+      const entry = entries.get(select) ?? enhance(select);
+      const state = signature(select);
+      if (state !== entry.signature) {
+        entry.signature = state;
+        render(select, entry);
+      }
+    });
     document.body.dataset.niceSelectReady = "true";
   }
 
-  function schedule() { if (!disposed && !frame) frame = requestAnimationFrame(synchronize); }
-  function selectOption(event: JQuery.ClickEvent) {
-    const option = event.currentTarget as HTMLElement;
-    const dropdown = option.closest<HTMLElement>(".nice-select");
-    const select = dropdown?.previousElementSibling;
-    if (!(select instanceof HTMLSelectElement) || select.disabled) return;
-    const index = Array.from(dropdown!.querySelectorAll(".option")).indexOf(option);
-    if (index < 0 || select.options[index].disabled) return;
-    select.selectedIndex = index;
-    dropdown!.querySelectorAll(".option").forEach((item, i) => item.classList.toggle("selected", i === index));
-    const current = dropdown!.querySelector(".current");
-    if (current) current.textContent = select.options[index].dataset.display || select.options[index].text;
-    select.dispatchEvent(new Event("change", { bubbles: true }));
-    schedule();
-  }
-
-  $(document).on("click.jobpathNiceSelect", ".nice-select .option:not(.disabled)", selectOption);
-  // An enclosing label otherwise forwards the click to the hidden select and closes the dropdown.
-  $(document).on("click.jobpathNiceSelect", ".nice-select", event => event.preventDefault());
-  $(document).on("click.jobpathNiceSelect keydown.jobpathNiceSelect", schedule);
-  document.addEventListener("reset", schedule, true);
-  const onInvalid = (event: Event) => {
-    const select = event.target;
-    if (!(select instanceof HTMLSelectElement)) return;
-    const entry = entries.get(select);
+  document.addEventListener("click", event => {
+    if (active && !active.dropdown.contains(event.target as Node)) close();
+  }, { signal });
+  document.addEventListener("focusin", event => {
+    if (active && !active.dropdown.contains(event.target as Node)) close();
+  }, { signal });
+  document.addEventListener("change", schedule, { signal });
+  document.addEventListener("reset", schedule, { signal, capture: true });
+  document.addEventListener("invalid", event => {
+    if (!(event.target instanceof HTMLSelectElement)) return;
+    const entry = entries.get(event.target);
     if (!entry) return;
     event.preventDefault();
     entry.dropdown.setAttribute("aria-invalid", "true");
-    entry.dropdown.focus();
-  };
-  document.addEventListener("invalid", onInvalid, true);
+    const firstInvalid = event.target.form?.querySelector(":invalid");
+    if (!firstInvalid || firstInvalid === event.target) entry.dropdown.focus();
+  }, { signal, capture: true });
+
   const observer = new MutationObserver(schedule);
-  observer.observe(document.body, { subtree: true, childList: true, attributes: true, attributeFilter: ["selected", "disabled", "value", "label"] });
+  observer.observe(document.body, {
+    subtree: true, childList: true, characterData: true, attributes: true,
+    attributeFilter: ["selected", "disabled", "value", "label", "required", "aria-label", "data-display", "size", "multiple"],
+  });
   synchronize();
-  const cleanup = () => {
-    if (disposed) return;
-    disposed = true;
+
+  return () => {
+    listeners.abort();
     cancelAnimationFrame(frame);
     observer.disconnect();
-    document.removeEventListener("reset", schedule, true);
-    document.removeEventListener("invalid", onInvalid, true);
-    $(document).off(".jobpathNiceSelect");
     entries.forEach((entry, select) => remove(select, entry));
     delete document.body.dataset.niceSelectReady;
-    signal.removeEventListener("abort", cleanup);
   };
-  signal.addEventListener("abort", cleanup, { once: true });
-  if (signal.aborted) cleanup();
-  return cleanup;
 }

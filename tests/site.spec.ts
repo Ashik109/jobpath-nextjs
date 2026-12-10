@@ -249,3 +249,20 @@ test("home search, grid/list toggle, video lightbox and slider route cleanup", a
   await page.screenshot({ path: "test-results/about-desktop.png", fullPage: false, animations: "disabled" });
   expect(errors).toEqual([]);
 });
+
+test("static landing page scroll and review controls work without a library", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("pageerror", error => errors.push(error.message));
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/landing/index.html");
+  const reviews = page.getByRole("button", { name: "Read More Reviews" });
+  await reviews.click();
+  const collapse = page.getByRole("button", { name: "View Less Reviews" });
+  await expect(collapse).toHaveAttribute("aria-expanded", "true");
+  await expect(page.locator("header")).toHaveClass(/\bsticky\b/);
+  await collapse.click();
+  await expect(page.getByRole("button", { name: "View All Reviews" })).toHaveAttribute("aria-expanded", "false");
+  await page.getByRole("button", { name: "Scroll to top" }).click();
+  await expect.poll(() => page.evaluate(() => window.scrollY)).toBe(0);
+  expect(errors).toEqual([]);
+});

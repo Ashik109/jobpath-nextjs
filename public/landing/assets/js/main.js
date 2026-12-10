@@ -1,122 +1,45 @@
-!(function (e) {
-    "use strict";
-    let t = window.innerWidth;
-    (e.exists = function (t) {
-        return e(t).length > 0;
-    })
-    var o = {
-        m: function (e) {
-            o.d(), o.methods();
-        },
-        d: function (t) {
-            (this._window = e(window)), (this._document = e(document)), (this._body = e("body")), (this._html = e("html"));
-        },
-        methods: function (e) {
-            o.stickyHeader(), o.WowJs(), o.sideMenu(), o.mesonaryTab(), o.feedbackCollupsShow();
-        },
-        stickyHeader: function (t) {
-            e(window).scroll(function () {
-                e(this).scrollTop() > 150 ? e(".header--sticky").addClass("sticky") : e(".header--sticky").removeClass("sticky");
-            });
-        },
-        sideMenu: function () {
-            e(document).on("click", "#menu-btn", function () {
-                e("#side-bar").addClass("show"), e("#anywhere-home").addClass("bgshow");
-            }),
-                e(document).on("click", ".close-icon-menu", function () {
-                    e("#side-bar").removeClass("show"), e("#anywhere-home").removeClass("bgshow");
-                }),
-                e(document).on("click", "#anywhere-home", function () {
-                    e("#side-bar").removeClass("show"), e("#anywhere-home").removeClass("bgshow");
-                }),
-                e(document).on("click", ".onepage .mainmenu li a", function () {
-                    e("#side-bar").removeClass("show"), e("#anywhere-home").removeClass("bgshow");
-                });
-        },
-        mesonaryTab: function () {
-            e(window).on("load", function () {
-                if (e(".main-isotop").length) {
-                    var t = new Isotope(".filter", { itemSelector: ".element-item", layoutMode: "fitRows", fitRows: { equalheight: !0 } }),
-                        o = {
-                            ium: function (e) {
-                                return e.querySelector(".name").textContent.match(/ium$/);
-                            },
-                        };
-                    document.querySelector(".filters-button-group").addEventListener("click", function (e) {
-                        if (matchesSelector(e.target, "button")) {
-                            var i = e.target.getAttribute("data-filter");
-                            (i = o[i] || i), t.arrange({ filter: i });
-                        }
-                    });
-                    for (var i = document.querySelectorAll(".button-group"), n = 0, s = i.length; n < s; n++) r(i[n]);
-                    function r(e) {
-                        e.addEventListener("click", function (t) {
-                            matchesSelector(t.target, "button") && (e.querySelector(".is-checked").classList.remove("is-checked"), t.target.classList.add("is-checked"));
-                        });
-                    }
-                }
-                e(".grid-masonary").length &&
-                    e(".grid-masonary").imagesLoaded(function () {
-                        e(".portfolio-filter").on("click", "button", function () {
-                            var o = e(this).attr("data-filter");
-                            t.isotope({ filter: o });
-                        });
-                        var t = e(".grid-masonary").isotope({ itemSelector: ".grid-item-p", percentPosition: !0, masonry: { columnWidth: ".grid-item-p" } });
-                    }),
-                    e(".portfolio-filter button").on("click", function (t) {
-                        e(this).siblings(".is-checked").removeClass("is-checked"), e(this).addClass("is-checked"), t.preventDefault();
-                    });
-            });
-        },
-        feedbackCollupsShow: function () {
-            document.addEventListener("DOMContentLoaded", function () {
-                var e = document.querySelector(".button-area-box-shadow .rts-btn"),
-                    t = document.querySelector(".overlay-bottom-section"),
-                    o = !1;
-                e &&
-                    t &&
-                    e.addEventListener("click", function () {
-                        o
-                            ? ((e.style.margin = ""), (e.innerHTML = "View All Reviews"), t.classList.add("overlay-bottom-section"))
-                            : ((e.style.margin = "0px auto 0 auto"), (e.innerHTML = "View Less Reviews"), t.classList.remove("overlay-bottom-section")),
-                            (o = !o);
-                    });
-            });
-        },
-        WowJs: function (t) {
-            new WOW().init();
-        },
-    };
-    o.m(),
-        e(document).ready(function () {
-            e(".accordion-item .accordion-header").click(function () {
-                var t = e(this).parent();
-                t.hasClass("active")
-                    ? (t.removeClass("active"), t.find(".accordion-content").slideUp(280))
-                    : (e(".accordion-item").removeClass("active"), e(".accordion-item .accordion-content").slideUp(280), t.addClass("active"), t.find(".accordion-content").slideDown(280));
-            });
-        }),
-        document.querySelectorAll('a[href^="#"]').forEach((e) => {
-            e.addEventListener("click", function (e) {
-                e.preventDefault();
-                let t = this.getAttribute("href");
-                "#" === t ? window.scrollTo({ top: 0, behavior: "smooth" }) : document.querySelector(t).scrollIntoView({ behavior: "smooth" });
-            });
-        }),
-        e(document).ready(function () {
-            e(".working-process-accordion-one .accordion-collapse").on("show.bs.collapse", function () {
-                e(this).closest(".accordion-item").addClass("show");
-            }),
-                e(".working-process-accordion-one .accordion-collapse").on("hide.bs.collapse", function () {
-                    e(this).closest(".accordion-item").removeClass("show");
-                });
-        })
-    var i = e(window),
-        n = e(".scroll-top-btn");
-    i.on("scroll", function () {
-        i.scrollTop() > 150 ? n.fadeIn() : n.fadeOut();
-    }),
-        n.on("click", function () {
-            e("html,body").animate({ scrollTop: 0 }, 500);
+﻿(() => {
+    const header = document.querySelector(".header--sticky");
+    const scrollButton = document.querySelector(".scroll-top-btn");
+    const reviews = document.querySelector(".button-area-box-shadow");
+    const reviewToggle = reviews?.querySelector(".rts-btn");
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    function scrollBehavior() {
+        return reduceMotion.matches ? "instant" : "smooth";
+    }
+
+    function updateScrollControls() {
+        const scrolled = window.scrollY > 150;
+        header?.classList.toggle("sticky", scrolled);
+        if (scrollButton) scrollButton.style.display = scrolled ? "block" : "";
+    }
+
+    window.addEventListener("scroll", updateScrollControls, { passive: true });
+    updateScrollControls();
+    scrollButton?.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: scrollBehavior() });
+    });
+
+    reviewToggle?.addEventListener("click", event => {
+        event.preventDefault();
+        const collapsed = reviews.classList.toggle("overlay-bottom-section");
+        reviewToggle.textContent = collapsed ? "View All Reviews" : "View Less Reviews";
+        reviewToggle.style.margin = collapsed ? "" : "0 auto";
+        reviewToggle.setAttribute("aria-expanded", String(!collapsed));
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+        link.addEventListener("click", event => {
+            const hash = link.getAttribute("href");
+            const target = document.getElementById(hash.slice(1));
+            if (!target && hash !== "#") return;
+            event.preventDefault();
+            const behavior = scrollBehavior();
+            if (target) target.scrollIntoView({ behavior, block: "start" });
+            else window.scrollTo({ top: 0, behavior });
         });
-})(jQuery, window);
+    });
+
+    new window.WOW().init();
+})();

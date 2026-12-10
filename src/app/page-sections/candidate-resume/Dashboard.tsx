@@ -577,7 +577,7 @@ Wordpress
                 </li>
                 <li>
                   <span className={"skill__item"}>
-JQuery
+React
                   </span>
                   <span>
                     <i className={"fa-solid fa-xmark"}>

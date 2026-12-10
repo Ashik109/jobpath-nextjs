@@ -46,6 +46,6 @@ Run `npx playwright test tests/dashboard.spec.ts` after building for dashboard r
 
 Slider initialization is in `src/lib/sliders.ts`. Controls are scoped to their own section, loop buffers preserve the original card layout, and pagination represents the original items. Slider tests check all 62 template routes at 390, 820, 1440 and 1920 pixels, plus autoplay, dragging, resizing and navigation between pages.
 
-All select fields use the original jQuery Nice Select plugin and template CSS. `NiceSelectController` initializes new controls and removes widgets on route changes; native select values remain available to React handlers, form validation, search and saved profile drafts. The dependency override shares the project's jQuery 3.7.1 instead of installing the plugin's older jQuery dependency.
+Custom dropdowns use browser events and the template CSS. NiceSelectController initializes the controls on route changes and keeps their display in sync with native select values, which React handlers, form validation, search, and saved profile drafts use.
 
 Counters animate once when they enter the viewport through `src/lib/counters.ts`. The original spans, classes and number suffixes are preserved. Animations cancel on route changes and display final values immediately for reduced-motion preferences.

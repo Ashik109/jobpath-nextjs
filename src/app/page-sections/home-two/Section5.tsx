@@ -94,7 +94,7 @@ Software Engineer
                   </div>
                   <div className={"job__tags d-flex justify-content-center mb-3 flex-wrap gap-3"}>
                     <a href={"#"}>
-Jquery
+TypeScript
                     </a>
                     <a href={"#"}>
 Laravel

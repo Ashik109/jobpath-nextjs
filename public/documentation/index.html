@@ -259,7 +259,7 @@ npm run dev</code></pre>
         <li>Closed submenus are inert, so their links cannot receive keyboard focus.</li>
         <li>The offcanvas shell, logo, account buttons and social links are in <code>page-sections/about/MobileMenu.tsx</code>.</li>
       </ul>
-      <p>Bootstrap controls the offcanvas panel. The original MeanMenu jQuery script is not initialized for this React menu. Avoid initializing it in parallel, which would duplicate the navigation.</p>
+      <p>Bootstrap controls the offcanvas panel. React controls the nested menu toggles.</p>
     </section>
 
     <section id="plugins">
@@ -270,11 +270,11 @@ npm run dev</code></pre>
         <tr><td>ApexCharts</td><td>Sample dashboard area charts.</td><td><code>src/lib/theme.ts</code></td></tr>
         <tr><td>GLightbox</td><td>Image and video previews.</td><td><code>src/lib/theme.ts</code></td></tr>
         <tr><td>AOS</td><td>Scroll-reveal animations and route refresh.</td><td><code>AosController.tsx</code></td></tr>
-        <tr><td>jQuery Nice Select</td><td>Original select appearance, synchronized with native controls.</td><td><code>NiceSelectController.tsx</code>, <code>src/lib/nice-select.ts</code></td></tr>
+        <tr><td>Custom select controls</td><td>Original select appearance, synchronized with native controls.</td><td><code>NiceSelectController.tsx</code>, <code>src/lib/nice-select.ts</code></td></tr>
         <tr><td>Counters</td><td>Once-per-visibility number animations.</td><td><code>src/lib/counters.ts</code></td></tr>
       </tbody></table></div>
       <p><code>ThemeController</code> initializes and cleans up integrations on route changes. Follow the existing cleanup pattern when adding plugins so event handlers, timers, overlays and instances do not accumulate.</p>
-      <p>The package override for <code>jquery-nice-select</code> shares the project's jQuery dependency. Do not add another jQuery copy or load the legacy <code>public/assets/js/main.js</code> globally alongside the React controllers.</p>
+      <p>Custom dropdowns use browser events and synchronize with the native select elements used for form submission and validation.</p>
     </section>
 
     <section id="testing">

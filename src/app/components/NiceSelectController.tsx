@@ -7,12 +7,7 @@ import { mountNiceSelects } from "@/lib/nice-select";
 function NiceSelectLifecycle() {
   const pathname = usePathname();
   const params = useSearchParams();
-  useLayoutEffect(() => {
-    const abort = new AbortController();
-    let cleanup: (() => void) | undefined;
-    void mountNiceSelects(abort.signal).then(dispose => { if (abort.signal.aborted) dispose(); else cleanup = dispose; });
-    return () => { abort.abort(); cleanup?.(); };
-  }, [pathname, params]);
+  useLayoutEffect(mountNiceSelects, [pathname, params]);
   return null;
 }
 
